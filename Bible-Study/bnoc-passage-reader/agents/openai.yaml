@@ -1,0 +1,6 @@
+interface:
+  display_name: "BNOC 성경 읽기"
+  short_description: "성경 단락을 연구해 한 편의 설교 글과 한 장씩 넘기는 화면으로"
+  default_prompt: "$bnoc-passage-reader로 이 장절이 속한 단락을 연구해서 한 편의 설교로 만들어줘."
+policy:
+  allow_implicit_invocation: true

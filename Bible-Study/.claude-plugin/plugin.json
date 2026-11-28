@@ -1,0 +1,13 @@
+{
+  "name": "bnoc-passage-reader",
+  "version": "1.2.0",
+  "description": "Study a Bible passage and hand it over as one sermon (BNOC 성경 읽기): takes a verse or a VerseDrop note, finds the paragraph it belongs to, researches the world of the text, the original Greek and Hebrew words, cross references and what Catholic, Presbyterian, Lutheran and Methodist teaching say, finds real stories on the web with opened sources, and writes a Korean sermon in Markdown plus a step-by-step mobile HTML reading screen with a share set (Open Graph tags and a thumbnail for KakaoTalk link previews). A checker blocks invented scenes, invented words of God and conditions the text does not state; nothing is rendered until a reviewer other than the writer has sealed it. Korean Bible text is fetched from the official sites; the public package ships KJV, SBLGNT/MorphGNT, WLC/OSHB and OpenBible cross references.",
+  "author": {
+    "name": "laguna821"
+  },
+  "homepage": "https://github.com/laguna821/Achmage-Skills/tree/main/Bible-Study",
+  "license": "MIT",
+  "skills": [
+    "./bnoc-passage-reader"
+  ]
+}

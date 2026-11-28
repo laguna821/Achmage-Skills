@@ -1,0 +1,126 @@
+/* BNOC 설교 화면. 색은 message.tokens.json에서 오고, 이 파일은 색 이름만 쓴다. 규칙은 references/design.md. */
+:root{
+  --sans:'Pretendard Variable',Pretendard,'SUIT Variable','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --serif:'Noto Serif KR','Nanum Myeongjo','AppleMyungjo','Batang',serif;
+  --rail:320px;--column:720px;--radius:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.8 var(--sans);word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-underline-offset:3px}
+button{font-family:var(--sans)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+/* 위 띠: 주제, 지금 자리, 진행, 건너뛰기 */
+header.bar{position:sticky;top:0;z-index:5;background:var(--bar);color:var(--bar-ink);padding:10px max(20px,calc((100vw - var(--column))/2 + 22px)) 9px;font:14px/1.4 var(--sans);border-bottom:1px solid var(--bar-line)}
+header.bar .brand,header.bar .ref,header.bar .hint{display:none}
+header.bar .theme{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.bar .title{font-weight:700}
+header.bar .idea::before{content:" · "}
+header.bar .where{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--bar-soft);margin-top:2px}
+header.bar .where b{font-weight:400;margin-left:auto}
+header.bar .track{height:3px;background:var(--bar-line);border-radius:2px;margin-top:7px}
+header.bar .track i{display:block;height:3px;background:var(--mark);border-radius:2px;width:0;transition:width .25s}
+header.bar .jump{display:flex;gap:6px;margin-top:8px}
+header.bar .jump button{flex:1;font-size:12px;line-height:1.4;color:var(--bar-ink);background:transparent;border:1px solid var(--bar-line);border-radius:999px;padding:4px 0;cursor:pointer}
+header.bar .jump button .full,header.bar .jump button em{display:none}
+header.bar .jump button[aria-current=true]{background:var(--mark);color:var(--on-mark);border-color:var(--mark);font-weight:700}
+button.shade{font-size:12px;line-height:1.4;color:var(--bar-soft);background:transparent;border:1px solid var(--bar-line);border-radius:999px;padding:2px 10px;cursor:pointer;white-space:nowrap}
+
+/* 가운데 한 장 */
+main{max-width:var(--column);margin:0 auto;padding:28px 22px 124px}
+section.card{display:none}
+section.card.on{display:block;animation:rise .28s ease}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){section.card.on,.word.on,.reveal.on{animation:none}html{scroll-behavior:auto}}
+h1{font-size:32px;line-height:1.32;font-weight:800;letter-spacing:-.02em;margin:.2em 0 .55em}
+h2{font-size:24px;line-height:1.42;font-weight:700;letter-spacing:-.015em;margin:.2em 0 .8em}
+p{margin:.9em 0}
+.eyebrow{color:var(--accent);font:700 13px/1.4 var(--sans);letter-spacing:.06em;margin-bottom:.5em}
+.src,.tag{color:var(--soft);font:14px/1.55 var(--sans)}
+.tag{display:inline-block;background:var(--tag);color:var(--tag-ink);border-radius:999px;padding:2px 11px;margin:0 0 .6em}
+
+/* 성경 본문은 언제나 명조, 설교의 말은 고딕 */
+blockquote{margin:1.1em 0;padding:16px 18px;background:var(--surface);border-left:3px solid var(--accent);border-radius:4px var(--radius) var(--radius) 4px;font-family:var(--serif)}
+blockquote p{margin:.45em 0}
+blockquote.big{font-size:22px;line-height:1.78}
+blockquote cite{display:block;margin-top:8px;color:var(--soft);font:14px/1.4 var(--sans);font-style:normal}
+blockquote cite a{color:var(--soft)}
+blockquote sup{color:var(--accent);font:700 12px var(--sans);margin-right:5px}
+blockquote.passage{font-size:17px;line-height:1.85}
+
+.theme-line{font-weight:700;font-size:20px;line-height:1.65;padding:15px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:1.4em 0}
+.meaning{font-weight:700;font-size:20px;line-height:1.7;margin:1em 0}
+.declare{font-size:23px;line-height:1.5;font-weight:800;letter-spacing:-.015em;color:var(--accent);margin:1.2em 0 .4em}
+.ask{font-size:20px;line-height:1.7;font-weight:500;margin:1em 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:1em 0}
+.chips button{font:19px/1.5 var(--serif);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-bottom:3px solid var(--accent);border-radius:10px;padding:6px 14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--solid);border-color:var(--solid);color:var(--on-solid)}
+.word{display:none;margin:.6em 0 1em;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.word.on{display:block;animation:rise .2s ease}
+.word dl{display:grid;grid-template-columns:5.2em 1fr;gap:3px 12px;margin:0 0 .7em;font:15px/1.6 var(--sans)}
+.word dt{color:var(--soft)}.word dd{margin:0}.word p{margin:.2em 0}
+.reveal{display:none}.reveal.on{display:block;animation:rise .25s ease}
+button.more{font:700 16px var(--sans);color:var(--accent);background:transparent;border:1.5px solid var(--accent);border-radius:999px;padding:10px 20px;margin:.6em 0;cursor:pointer}
+ol.steps{list-style:none;padding:0;margin:1em 0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;margin:.5em 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+ol.steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:var(--solid);color:var(--on-solid);font:700 14px/26px var(--sans);text-align:center}
+ol.steps li small{display:block;color:var(--soft);font:13px var(--sans)}
+details.trad{margin:.5em 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:4px 14px;font:16px/1.7 var(--sans)}
+details.trad summary{cursor:pointer;padding:8px 0;font-weight:700;min-height:44px}
+details.trad table{width:100%;border-collapse:collapse;margin:0 0 .6em}
+details.trad td{border-top:1px solid var(--line);padding:8px 4px;vertical-align:top}
+details.trad td:first-child{width:4.4em;color:var(--soft)}
+.mirror p{font-size:19px;line-height:1.7;font-weight:500;margin:.7em 0;padding-left:14px;border-left:3px solid var(--accent)}
+.today{background:var(--surface);border:1px dashed var(--accent);border-radius:var(--radius);padding:12px 14px}
+.today .tag{margin:0 8px 0 0}
+.limit{color:var(--soft);font-size:16px;border-top:1px solid var(--line);padding-top:.8em}
+textarea{width:100%;min-height:90px;margin-top:.8em;padding:12px;font:16px/1.6 var(--sans);border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+textarea::placeholder{color:var(--soft)}
+.prayer{font-family:var(--serif);font-style:italic}
+.recap li{margin:.5em 0;font-weight:700;font-size:19px}
+
+/* 1.1: 번호, 속말, 고백문, 축원. 새 색은 없다. 번호와 축원은 옅은 글, 고백문은 한 단 올린 면 */
+.number{font:500 14px/1.5 var(--sans);color:var(--soft);letter-spacing:.02em;margin:1.4em 0 -.7em}
+.inner{margin:.4em 0 1.3em}
+.inner p{margin:.15em 0;padding-left:1.4em;font-size:18px;line-height:1.75}
+.confess{margin:1.6em 0 .8em;padding:18px 20px;background:var(--surface);border-radius:var(--radius);text-align:center;font-weight:700;line-height:1.7}
+.bless{margin:1.4em 0 0;color:var(--soft);font-size:15px;line-height:1.7}
+
+/* 아래 띠: 앞뒤로 넘기기 */
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px max(22px,calc((100vw - var(--column))/2 + 22px));font:15px var(--sans);color:var(--soft)}
+nav button{font:700 16px var(--sans);padding:11px 24px;border-radius:999px;border:1px solid var(--solid);background:var(--solid);color:var(--on-solid);cursor:pointer}
+nav button[disabled]{opacity:.25;cursor:default}
+nav button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+
+/* 넓은 화면: 위 띠가 왼쪽 기둥이 되고, 글은 읽기 좋은 폭으로 가운데에 선다 */
+@media (min-width:1024px){
+  body{display:grid;grid-template-columns:var(--rail) minmax(0,1fr)}
+  header.bar{position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;padding:40px 28px 28px;border-bottom:0;border-right:1px solid var(--bar-line);font-size:15px}
+  header.bar .brand{display:block;font:700 12px/1.4 var(--sans);letter-spacing:.12em;color:var(--bar-soft)}
+  header.bar .ref{display:block;margin-top:28px;font:700 13px/1.4 var(--sans);letter-spacing:.06em;color:var(--mark)}
+  header.bar .theme{white-space:normal;overflow:visible;margin-top:8px}
+  header.bar .title{display:block;font-size:24px;line-height:1.35;font-weight:800;letter-spacing:-.02em}
+  header.bar .idea{display:block;margin-top:14px;padding-top:14px;border-top:1px solid var(--bar-line);font-size:15px;line-height:1.7;color:var(--bar-soft)}
+  header.bar .idea::before{content:none}
+  header.bar .where{margin-top:30px;font-size:13px}
+  header.bar .track{margin-top:9px}
+  header.bar .jump{flex-direction:column;gap:2px;margin-top:18px}
+  header.bar .jump button{flex:none;display:flex;justify-content:space-between;align-items:center;text-align:left;font-size:15px;border:0;border-radius:8px;padding:9px 12px;color:var(--bar-soft)}
+  header.bar .jump button:hover{background:var(--bar-line);color:var(--bar-ink)}
+  header.bar .jump button .short{display:none}
+  header.bar .jump button .full{display:inline}
+  header.bar .jump button em{display:inline;font-style:normal;font-size:12px;opacity:.75}
+  header.bar .jump button[aria-current=true]{background:var(--mark);color:var(--on-mark)}
+  header.bar .hint{display:block;margin-top:auto;padding-top:28px;font-size:12px;line-height:1.6;color:var(--bar-soft)}
+  header.bar .where button.shade{display:none}
+  header.bar .hint button.shade{margin-bottom:10px}
+  main{width:100%;padding:64px 40px 140px}
+  h1{font-size:40px}h2{font-size:27px}
+  blockquote.big{font-size:23px}
+  nav{left:var(--rail);padding:14px max(40px,calc((100vw - var(--rail) - var(--column))/2 + 40px))}
+}
+@media (max-width:1023px){header.bar .hint{display:none}}
+@media (max-width:420px){body{font-size:17px}h1{font-size:28px}h2{font-size:22px}blockquote.big{font-size:20px}main{padding:22px 18px 120px}}
+@media print{header.bar,nav,button.more,textarea{display:none}section.card{display:block;break-inside:avoid;margin-bottom:2em}.reveal,.word{display:block}body{display:block;background:#fff;color:#000}}

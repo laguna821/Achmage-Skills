@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>$title · BNOC 성경 읽기</title>
+  <style>$css</style>
+</head>
+<body>
+  <header class="mast">
+    <div class="frame mast-inner">
+      <a class="brand" href="#words">BNOC<span>성경 읽기</span></a>
+      <nav aria-label="읽기 도구">
+        <a href="#courses" id="course-link">교단 코스</a>
+        <button type="button" id="contents" aria-haspopup="dialog">목차</button>
+      </nav>
+    </div>
+  </header>
+  <main class="frame spread">
+    <aside class="cover-pane">
+      $cover
+      <div class="cover-heading">
+        <p>$reference</p>
+        <p class="book-title">$title</p>
+      </div>
+    </aside>
+    <article class="page" aria-labelledby="title">
+      <div class="folio"><span id="chapter">본문 읽기</span><span id="position"></span></div>
+      <progress id="progress" aria-label="현재 읽기 위치" value="0" max="1"></progress>
+      <div id="current-passage" class="current-passage" hidden></div>
+      <section id="card">
+        <h1 id="title" tabindex="-1">$title</h1>
+        <div id="activity"></div>
+        <noscript><p>학습 화면을 열려면 자바스크립트가 필요합니다. 함께 제공된 guide.md에서 같은 해설을 읽을 수 있습니다.</p></noscript>
+      </section>
+      <nav class="pager" aria-label="카드 이동" hidden>
+        <p id="status" role="status"></p>
+        <div class="controls">
+          <button type="button" id="prev">이전</button>
+          <button type="button" id="next" class="primary">다음</button>
+        </div>
+      </nav>
+    </article>
+    <footer class="site-footer">
+      <button id="references" type="button" aria-haspopup="dialog">판본과 출처</button>
+      <button id="concordance" type="button" aria-haspopup="dialog" hidden>다른 용례</button>
+    </footer>
+  </main>
+  <dialog aria-labelledby="sheet-title" id="sheet">
+    <form method="dialog" class="sheet-controls"><button type="submit" value="close">닫기</button></form>
+    <h2 id="sheet-title" tabindex="-1"></h2>
+    <div id="sheet-content"></div>
+    <form method="dialog" class="sheet-end"><button id="sheet-done" type="submit" class="primary" value="done">읽던 카드로 돌아가기</button></form>
+  </dialog>
+  <script type="application/json" id="study-data">$data</script>
+  <script>$script</script>
+</body>
+</html>

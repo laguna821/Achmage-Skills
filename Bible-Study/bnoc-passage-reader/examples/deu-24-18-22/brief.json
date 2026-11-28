@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 5,
+  "passageRef": "신 24:18-22",
+  "focus": "GAE:DEU.24.19",
+  "boundary": "신 24:18-22는 '애굽에서 종 되었던 것을 기억하라 ... 명령하노라'는 틀(18절, 22절)이 추수·감람·포도의 세 가지 '남겨두라'는 규례(19-21절)를 감싸는 한 단락이다. 18절의 주제(기억과 명령)가 22절에서 그대로 되풀이되며 닫히고, 23절부터는 다른 소재(재판, 형벌)로 넘어가므로 22절에서 끊는다. 19-21절의 반복되는 명령이 단락의 몸통이라 focus는 그 첫 자리인 19절로 정했다.",
+  "setting": [],
+  "world": [
+    {
+      "kind": "수",
+      "unit": 1,
+      "fact": "미쉬나 페아 1:1은 밭 모퉁이(페아)를 토라가 정한 양이 없는 것들 중 하나로 꼽는다.",
+      "verses": [],
+      "source": {
+        "label": "미쉬나 페아 1:1 (Sefaria)",
+        "url": "https://www.sefaria.org/Mishnah_Peah.1.1?lang=bi"
+      },
+      "checked": "Sefaria API로 해당 항을 열어 '페아, 첫 열매, 성전에 보일 것, 자비를 베푸는 일, 토라 공부'가 정해진 양이 없는 것들로 나열된 것을 확인함"
+    },
+    {
+      "kind": "풍습",
+      "unit": 1,
+      "fact": "미쉬나 페아 5:7은 추수꾼과 밭 주인이 둘 다 잊은 단만 '잊은 단(쉬키카)'으로 인정하고, 가난한 사람이 몸으로 가리거나 검불로 덮어 둔 단은 인정하지 않는다고 규정한다.",
+      "verses": [],
+      "source": {
+        "label": "미쉬나 페아 5:7 (Sefaria)",
+        "url": "https://www.sefaria.org/Mishnah_Peah.5.7?lang=bi"
+      },
+      "checked": "Sefaria API로 해당 항을 열어 '잊은 단'으로 인정되지 않는 세 가지 경우를 확인함"
+    },
+    {
+      "kind": "풍습",
+      "unit": 2,
+      "fact": "미쉬나 페아 7:1은 이름이나 소출의 많음, 자리(술 틀 곁 등)로 알려진 감람나무는 주인이 잊었다고 해도 '잊힌 것'으로 인정하지 않는다고 규정한다.",
+      "verses": [],
+      "source": {
+        "label": "미쉬나 페아 7:1 (Sefaria)",
+        "url": "https://www.sefaria.org/Mishnah_Peah.7.1?lang=bi"
+      },
+      "checked": "Sefaria API로 해당 항을 열어 '이름, 소출, 자리'로 구별되는 나무는 잊힌 것으로 치지 않는다는 규정을 확인함"
+    },
+    {
+      "kind": "사람",
+      "unit": "scene",
+      "fact": "유대 백과(1906)의 '자선과 구제 기관' 항목은 밭 모퉁이, 추수 뒤 떨어진 것, 잊은 단, 일곱째 해의 소출까지는 땅 주인의 소유권이 미치지 않으며 그것은 나그네, 고아, 과부의 것이 된다고 설명한다.",
+      "verses": [],
+      "source": {
+        "label": "Jewish Encyclopedia, 'Charity and Charitable Institutions'",
+        "url": "https://www.jewishencyclopedia.com/articles/4248"
+      },
+      "checked": "항목을 열어 레위기 19:9-10, 23:22와 신명기 24:19-21을 근거로 든 문장을 확인함",
+      "today": "오늘로 치면 법적 보호자나 안정된 소득, 가족의 울타리가 없어 스스로 생계를 꾸릴 수 없는 처지에 가깝다",
+      "todayBasis": "유대 백과가 설명하는 나그네(거류민, 정착한 땅이 없음)·고아(부모 없음)·과부(남편 없음)의 공통점, 곧 '자기 몫의 땅이나 보호자가 없는 처지'를 오늘의 처지에 그대로 견준 것이다"
+    },
+    {
+      "kind": "글",
+      "unit": "scene",
+      "fact": "이 말을 듣는 이스라엘은 이미 '하나님이 고아와 과부를 위해 정의를 행하시고 나그네를 사랑하여 떡과 옷을 주신다'는 말과 '너희도 애굽 땅에서 나그네 되었다'는 말을 알고 있었다.",
+      "verses": [
+        "GAE:DEU.10.18",
+        "GAE:DEU.10.19"
+      ],
+      "checked": "신명기 10:18-19를 받아 와 확인함"
+    }
+  ],
+  "words": [
+    {
+      "quote": "속량하신",
+      "english": "redeemed",
+      "original": "וַֽיִּפְדְּךָ֛",
+      "sound": "바이이프데카",
+      "note": "히브리어 동사 파다(פָּדָה)에서 온 말로, 몸값을 치르고 종이나 포로를 자유롭게 하는 것을 가리킨다.",
+      "verseId": "GAE:DEU.24.18"
+    },
+    {
+      "quote": "그 한 뭇을",
+      "english": "a sheaf",
+      "original": "עֹ֣מֶר",
+      "sound": "오메르",
+      "note": "오메르는 묶어 둔 곡식 다발이다. 구약 전체에 8번뿐 나오며, 레위기 23장에서는 제사장에게 바치는 첫 이삭단을 가리키는 제사 용어로도 쓰인다."
+    },
+    {
+      "quote": "잊어버렸거든",
+      "english": "hast forgot",
+      "original": "וְשָֽׁכַחְתָּ֧",
+      "sound": "베샤카흐타",
+      "note": "히브리어 동사 샤카흐(잊다)에서 온 말이다. 미쉬나는 이 '잊은 것'을 쉬키카라는 별도의 법 조항으로 다룬다."
+    },
+    {
+      "quote": "객과 고아와 과부",
+      "english": "for the stranger, for the fatherless, and for the widow",
+      "original": "לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה",
+      "sound": "라겔 라야톰 벨라알마나",
+      "note": "19절은 같은 히브리어 게르(גֵּר)를 '나그네'로, 20·21절은 '객'으로 옮겼다. 번역어만 다르고 원문의 낱말은 같다.",
+      "verseId": "GAE:DEU.24.20"
+    }
+  ],
+  "knots": [
+    {
+      "type": "낱말의 여러 뜻",
+      "unit": 1,
+      "finding": "오메르(עֹמֶר)는 성경에 8번뿐 나오는데, 레위기 23:10에서는 제사장에게 바치는 첫 이삭단(의례용 제물)을 가리키고, 신명기 24:19와 욥기 24:10에서는 밭에 그냥 남겨진 평범한 곡식 단을 가리킨다. 신명기 본문의 오메르는 제사가 아니라 들에 놓인 평범한 몫이다.",
+      "verses": [
+        "GAE:LEV.23.10",
+        "GAE:JOB.24.10"
+      ],
+      "where": "'그 한 뭇을'(오메르)",
+      "evidence": [
+        "ctx-lev23b.json",
+        "ctx-job24.json"
+      ]
+    },
+    {
+      "type": "앞뒤 문맥",
+      "unit": 0,
+      "finding": "바로 앞 14-17절은 가난한 품꾼의 품삯을 당일에 주라는 것과 객과 고아의 송사를 억울하게 하지 말고 과부의 옷을 전당 잡지 말라는 명령이다. 18-22절의 추수 규례는 이 사회적 약자 보호 규례의 연속이며 같은 세 부류(나그네, 고아, 과부 / 17절의 객, 고아, 과부)를 향한다.",
+      "verses": [
+        "GAE:DEU.24.14",
+        "GAE:DEU.24.15",
+        "GAE:DEU.24.16",
+        "GAE:DEU.24.17"
+      ],
+      "where": "18-22절 전체 단락",
+      "evidence": [
+        "ctx-24_14-17.json"
+      ]
+    },
+    {
+      "type": "용례",
+      "unit": 1,
+      "finding": "같은 '오메르'(곡식 단) 장면이 룻기 2:15-16에서 실제로 지켜지는 모습으로 나온다. 보아스는 일꾼들에게 룻을 책망하지 말라고 하고 단에서 일부러 조금씩 뽑아 버려서 룻이 줍게 하라고 명령했다. 신명기의 규례(다시 가서 가져오지 말라)보다 더 나아간 자발적 선행이다.",
+      "verses": [
+        "GAE:RUT.2.15",
+        "GAE:RUT.2.16"
+      ],
+      "where": "'다시 가서 가져오지 말고 ... 남겨두라'",
+      "evidence": [
+        "ctx-ruth2c.json"
+      ]
+    },
+    {
+      "type": "정석 연결",
+      "unit": 1,
+      "finding": "레위기 19:9-10과 23:22는 밭 모퉁이와 떨어진 이삭을 가난한 자와 거류민을 위해 남기라고 명령하여 추수 전체(밭 모퉁이)로 더 넓게 규정한다. 신명기 24:19-21은 그 가운데 이미 지나간 뒤 '잊은 것'에 한정해 세 작물(곡식, 감람, 포도)로 구체화한다. openbible.info 표에서 레위기 19:9-10은 표 수 9, 23:22는 표 수 12로 신 24:19-21과 연결된다.",
+      "verses": [
+        "GAE:LEV.19.9",
+        "GAE:LEV.19.10",
+        "GAE:LEV.23.22"
+      ],
+      "where": "'남겨두라'(19-21절의 반복 명령)",
+      "evidence": [
+        "ctx-lev19.json",
+        "ctx-lev23.json"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "verses": [
+        "GAE:DEU.24.18"
+      ],
+      "covers": [
+        "GAE:DEU.24.18",
+        "GAE:DEU.24.22"
+      ],
+      "feature": "반복되는 말",
+      "observation": "'너는 애굽에서 종 되었던 일과 ... 기억하라 이러므로 내가 네게 이 일을 행하라 명령하노라'는 문장이 18절과 22절에 거의 그대로 되풀이되어 19-21절의 명령 전체를 감싼다.",
+      "text": {
+        "subject": "너",
+        "verb": "기억하라",
+        "mood": "명령",
+        "scope": "개인"
+      },
+      "declare": {
+        "say": "값 주고 건지신 하나님을 기억하며 약자의 몫을 남기십시오.",
+        "subject": "신자",
+        "form": "명령",
+        "scope": "개인"
+      },
+      "relation": "같다",
+      "proof": {
+        "verseId": "GAE:DEU.24.18",
+        "quote": "네 하나님 여호와께서 너를 거기서 속량하신 것을 기억하라"
+      },
+      "hisWork": "하나님이 애굽에서 종 되었던 너를 거기서 속량하셨습니다.",
+      "condition": null,
+      "once": false,
+      "hisWorkFrom": {
+        "verseId": "GAE:DEU.24.18",
+        "quote": "네 하나님 여호와께서 너를 거기서 속량하신"
+      }
+    },
+    {
+      "verses": [
+        "GAE:DEU.24.19"
+      ],
+      "covers": [
+        "GAE:DEU.24.19"
+      ],
+      "feature": "하나님(예수님)의 말씀·명령",
+      "observation": "추수하다가 놓친 한 뭇을 다시 가서 가져오지 말고 나그네와 고아와 과부를 위하여 남겨두라는 명령이다.",
+      "text": {
+        "subject": "너",
+        "verb": "다시 가서 가져오지 말고 나그네와 고아와 과부를 위하여 남겨두라",
+        "mood": "명령",
+        "scope": "개인"
+      },
+      "declare": {
+        "say": "일하다가 놓친 것은 다시 거두지 말고 남기십시오.",
+        "subject": "신자",
+        "form": "명령",
+        "scope": "개인"
+      },
+      "relation": "같다",
+      "proof": {
+        "verseId": "GAE:DEU.24.19",
+        "quote": "나그네와 고아와 과부를 위하여 남겨두라"
+      },
+      "condition": null,
+      "once": false
+    },
+    {
+      "verses": [
+        "GAE:DEU.24.20"
+      ],
+      "covers": [
+        "GAE:DEU.24.20",
+        "GAE:DEU.24.21"
+      ],
+      "feature": "반복되는 말",
+      "observation": "'남겨두라'는 같은 명령이 감람(20절)과 포도(21절)에 그대로 반복되어, 추수 후의 두 번째 거둠까지 포기하라고 말한다.",
+      "text": {
+        "subject": "너",
+        "verb": "그 가지를 다시 살피지 말고 그 남은 것은 객과 고아와 과부를 위하여 남겨두며",
+        "mood": "명령",
+        "scope": "개인"
+      },
+      "declare": {
+        "say": "더 거둘 수 있어도 다시 살피지 말고 남기십시오.",
+        "subject": "신자",
+        "form": "명령",
+        "scope": "개인"
+      },
+      "relation": "같다",
+      "proof": {
+        "verseId": "GAE:DEU.24.20",
+        "quote": "그 남은 것은 객과 고아와 과부를 위하여 남겨두며"
+      },
+      "condition": null,
+      "once": false
+    }
+  ],
+  "unitsLogic": "하나의 명령(기억하라)이 인정의 틀로 전체를 감싸고, 그 틀 안에서 구체적인 세 작물(곡식·감람·포도)에 같은 명령(남겨두라)이 반복된다: 틀 - 반복을 통한 강조의 구조다.",
+  "links": [
+    {
+      "verseId": "GAE:RUT.2.16",
+      "relation": "인물 사례",
+      "why": "룻기의 보아스는 신명기 24:19-21의 규례를 넘치게 지킨 사례다. 모압 여인 룻(이방 나그네)에게 곡식 단에서 일부러 뽑아 떨어뜨려 주라고 명령했다.",
+      "basis": "openbible.info 표에서 룻기 2:16이 신명기 24:19에서 표 수 4로 연결된다. 또 '단'(오메르)이라는 같은 소재가 쓰였다"
+    },
+    {
+      "verseId": "GAE:JOB.24.10",
+      "relation": "대조",
+      "why": "욥기 24:9-11은 악인이 고아의 옷을 볼모 잡고 곡식 단을 나르는 자를 굶주리게 하는 모습을 그려, 신명기의 규례가 지켜지지 않을 때 어떤 일이 벌어지는지 비춘다.",
+      "basis": "같은 히브리어 낱말 오메르(עֹמֶר)가 쓰였다(usage.py 결과 8회 가운데 하나)"
+    },
+    {
+      "verseId": "GAE:DEU.10.18",
+      "relation": "같은 주제",
+      "why": "하나님이 먼저 고아와 과부를 위해 정의를 행하시고 나그네를 사랑하신다는 10:18-19은 24:19-21 규례의 신학적 근거가 된다.",
+      "basis": "본문 자체의 문맥(신명기 안에서 '나그네·고아·과부'와 '애굽에서 나그네/종 되었던 것을 기억하라'는 말이 10장과 24장에 되풀이된다)"
+    },
+    {
+      "verseId": "GAE:LEV.19.9",
+      "relation": "같은 낱말·표현",
+      "why": "레위기 19:9-10은 밭 모퉁이까지 다 거두지 말고 떨어진 이삭도 줍지 말라고 하여 신명기 24장과 같은 추수 규례를 다른 자리에서 되풀이한다.",
+      "basis": "openbible.info 표에서 표 수 9로 연결된다"
+    }
+  ],
+  "commonGround": [
+    {
+      "id": "cg1",
+      "statement": "가진 것을 나누어 가난한 사람, 나그네, 고아와 과부를 돌보는 일은 선택이 아니라 하나님이 명하신 의무다.",
+      "sources": {
+        "catholic": {
+          "label": "가톨릭 교리서 2443-2446항 - 가난한 이를 돕지 않으면 하나님께 꾸짖음을 받으며, 정의가 요구하는 것은 자선이 아니라 갚아야 할 빚이다",
+          "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html"
+        },
+        "presbyterian": {
+          "label": "웨스트민스터 대요리문답 141문 - 여덟째 계명이 요구하는 의무로 능력에 따라 거저 주고 꾸어줄 것을 포함한다",
+          "url": "https://opc.org/lc.html"
+        },
+        "lutheran": {
+          "label": "일치신조 대교리문답 제7계명 해설(251항) - 이웃이 궁핍할 때 돕고 나누고 꾸어주라고 명하신다",
+          "url": "https://bookofconcord.cph.org/en/large-catechism/part_1/the_seventh_commandment/"
+        },
+        "methodist": {
+          "label": "웨슬리 표준설교 50편 '돈의 사용' - 돈은 나그네와 과부와 고아를 위한 것이라고 말한다",
+          "url": "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-50-the-use-of-money"
+        }
+      }
+    },
+    {
+      "id": "cg2",
+      "statement": "하나님은 스스로 거둘 밭이 없는 나그네와 고아와 과부를 먼저 돌보시는 분이며, 사람에게 그 돌봄을 나누어 맡기신다.",
+      "sources": {
+        "catholic": {
+          "label": "가톨릭 교리서 2443항 - 하나님은 가난한 이를 돕는 자를 축복하시고 외면하는 자를 꾸짖으신다",
+          "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html"
+        },
+        "presbyterian": {
+          "label": "웨스트민스터 대요리문답 141문 - 능력과 다른 이의 필요에 따라 거저 주고 꾸어주는 것이 하나님이 요구하시는 의무다",
+          "url": "https://opc.org/lc.html"
+        },
+        "lutheran": {
+          "label": "일치신조 대교리문답 제7계명 해설(247항) - 가난한 이를 돌보시는 하나님께서 그 울음을 들으신다",
+          "url": "https://bookofconcord.cph.org/en/large-catechism/part_1/the_seventh_commandment/"
+        },
+        "methodist": {
+          "label": "웨슬리 표준설교 50편 '돈의 사용' - 돈은 과부에게 남편을, 고아에게 아버지를 대신해 줄 수 있다",
+          "url": "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-50-the-use-of-money"
+        }
+      }
+    }
+  ],
+  "distinct": [
+    {
+      "tradition": "catholic",
+      "unit": 0,
+      "statement": "가난한 이에게 자기 몫을 주지 않는 것은 그들의 것을 '훔치는' 것과 같다(크리소스토무스의 말을 인용).",
+      "source": {
+        "label": "가톨릭 교리서 2446항",
+        "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html"
+      }
+    },
+    {
+      "tradition": "lutheran",
+      "unit": 1,
+      "statement": "가난한 이를 외면해 그가 울며 하늘에 호소하면, 그 울음은 가난한 이를 돌보시는 하나님께 닿아 가볍게 여길 일이 아니다.",
+      "source": {
+        "label": "일치신조 대교리문답 제7계명 해설(247항)",
+        "url": "https://bookofconcord.cph.org/en/large-catechism/part_1/the_seventh_commandment/"
+      }
+    },
+    {
+      "tradition": "methodist",
+      "unit": 2,
+      "statement": "돈을 다루는 세 가지 법칙은 '벌 수 있는 대로 벌고, 모을 수 있는 대로 모으고, 줄 수 있는 대로 주라'이며, 자신과 가족에게 필요한 것을 채운 뒤 남는 것은 모두 선을 행하는 데 쓰라고 한다.",
+      "source": {
+        "label": "웨슬리 표준설교 50편 '돈의 사용'",
+        "url": "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-50-the-use-of-money"
+      }
+    }
+  ],
+  "misreadings": [
+    {
+      "unit": 1,
+      "wrong": "이 규례는 그냥 농사 윤리나 복지 정책에 대한 조언이라 오늘 농사짓지 않는 사람과는 상관없다.",
+      "right": "본문은 '권고'가 아니라 하나님의 명령이며, 추수 때 놓친 몫은 처음부터 밭 주인의 소유가 아니라 나그네·고아·과부의 것으로 못박혀 있다. 소유권 자체가 거기까지 미치지 않는다.",
+      "verses": [
+        "GAE:DEU.24.19",
+        "GAE:LEV.19.9"
+      ]
+    },
+    {
+      "unit": 0,
+      "wrong": "'애굽에서 종 되었던 것을 기억하라'는 그냥 지난 일을 떠올리라는 감정적인 권유다.",
+      "right": "본문에서 '기억하라'는 명령 앞에 놓여 순종의 동기이자 근거다. 하나님이 먼저 값을 치르고 건지신 일을 말하고 그 다음에 명령하며, 18절과 22절이 명령 전체를 감싼다.",
+      "verses": [
+        "GAE:DEU.24.18",
+        "GAE:DEU.24.22"
+      ]
+    }
+  ],
+  "mustKeep": [
+    {
+      "id": "mk1",
+      "thought": "이 규례는 가난한 사람의 요청이나 땅 주인의 선심에 달린 것이 아니라, 하나님이 미리 정해 놓은 소유의 한계다. 밭 주인은 그 몫에 대해 선택권이 없다.",
+      "source": "가톨릭 교리서 2446항: '이미 정의로 빚진 것을 자선의 선물로 내놓는 것이 아니다'"
+    },
+    {
+      "id": "mk2",
+      "thought": "'그리하면 네 하나님 여호와께서 ... 복을 내리시리라'(19절)는 보장된 보상 공식이 아니라 조건적 약속이다. 규례를 지키는 것이 복을 자동으로 사는 것은 아니다.",
+      "source": "본문 자체 19절"
+    }
+  ],
+  "widenPaths": [
+    {
+      "unit": 0,
+      "steps": [
+        "애굽에서 종이었던 것을 기억하고 이 명령을 지키라",
+        "받은 구원과 자유를 기억하는 모든 사람에게 해당된다, 농사짓는 사람만이 아니다",
+        "내가 거저 받은 자라는 사실을 늘 기억하며 사는 태도"
+      ],
+      "basis": "신명기 10:19 '너희도 애굽 땅에서 나그네 되었음이니라'가 같은 기억의 논리를 다른 명령(나그네 사랑)에도 적용한다"
+    },
+    {
+      "unit": 1,
+      "steps": [
+        "추수할 때 잊은 곡식 단을 다시 가서 가져오지 말라",
+        "일이나 소득에서 생기는 모든 '여분'과 '놓친 것'에 적용된다, 곡식에만 한정되지 않는다",
+        "내 손에 들어온 것을 끝까지 움켜쥐지 않는 태도"
+      ],
+      "basis": "레위기 19:9-10과 23:22가 '밭 모퉁이'라는 같은 원리를 추수 전체로 넓게 적용한다"
+    },
+    {
+      "unit": 2,
+      "steps": [
+        "감람을 떤 후 가지를 다시 살피지 말고, 포도를 딴 후 남은 것을 다시 따지 말라",
+        "첫 수고만이 아니라 '한 번 더 거둘 수 있는' 권리까지 내려놓는 일이다",
+        "더 가질 수 있어도 멈추는 태도"
+      ],
+      "basis": "룻기 2:15-16에서 보아스가 규례보다 더 나아가 자발적으로 단에서 뽑아내어 준 사례가 이 넓힌 뜻을 받쳐준다"
+    }
+  ],
+  "audienceStates": [
+    "매년 거둘 소득이나 추수가 있는 사람 - 이 말씀은 '멈추라'는 명령으로 들린다, 더 거둘 수 있는데도 그만두어야 하는 불편함으로 다가온다",
+    "나그네, 고아, 과부처럼 스스로 거둘 밭이 없는 사람 - 이 말씀은 하나님이 이미 자기 몫을 정해 놓으셨다는 위로다",
+    "과거에 종살이(빚, 중독, 실패, 가난, 억눌림)에서 벗어난 경험이 있는 사람 - '애굽에서 종 되었던 것을 기억하라'는 말이 자기 이야기로 들린다"
+  ],
+  "repeats": [
+    {
+      "what": "'기억하라 ... 명령하노라'가 18절과 22절에 되풀이된다",
+      "verses": [
+        "GAE:DEU.24.18",
+        "GAE:DEU.24.22"
+      ],
+      "note": "단락을 감싸는 틀이다"
+    },
+    {
+      "what": "'나그네(객)와 고아와 과부를 위하여 남겨두라'가 19, 20, 21절에 세 번 되풀이된다",
+      "verses": [
+        "GAE:DEU.24.19",
+        "GAE:DEU.24.20",
+        "GAE:DEU.24.21"
+      ],
+      "note": "곡식, 감람, 포도 세 작물에 같은 명령이 반복된다"
+    },
+    {
+      "what": "작은 말 '다시'(가져오지 말라 / 살피지 말라 / 따지 말라)가 19, 20, 21절에 되풀이된다",
+      "verses": [
+        "GAE:DEU.24.19",
+        "GAE:DEU.24.20",
+        "GAE:DEU.24.21"
+      ],
+      "note": "이미 지나간 자리로 돌아가지 말라는 한 가지 동작을 세 번 말한다"
+    }
+  ],
+  "godVerses": [
+    {
+      "verseId": "GAE:DEU.24.18",
+      "quote": "네 하나님 여호와께서 너를 거기서 속량하신",
+      "actor": "하나님",
+      "where": "풀이"
+    },
+    {
+      "verseId": "GAE:DEU.24.19",
+      "quote": "네 하나님 여호와께서 네 손으로 하는 모든 일에 복을 내리시리라",
+      "actor": "하나님",
+      "where": "지나감",
+      "why": "이 단락에서 가장 무거운 절은 18·22절의 속량이며, 19절의 복은 그 뒤에 따르는 조건적 결과이므로 '찾아보니'에서 조건으로 짧게만 짚고 지나간다"
+    }
+  ],
+  "grace": {
+    "verseId": "GAE:DEU.24.18",
+    "quote": "네 하나님 여호와께서 너를 거기서 속량하신 것을 기억하라",
+    "say": "명령을 지키라고 말하기 전에 본문은 먼저 하나님이 너를 값 주고 건지신 일을 말합니다."
+  },
+  "christ": {
+    "path": "본문 안의 길",
+    "verses": [
+      "GAE:DEU.24.18",
+      "GAE:DEU.24.22"
+    ],
+    "note": "본문은 명령의 근거로 '하나님이 값을 치르고(속량) 종 되었던 자를 건지신 일'을 든다. 받은 자가 베푸는 자가 되는 이 틀은 성경 전체에서 그리스도의 속량으로 이어지는 결을 보여 준다. 다만 이 절 자체가 신약에서 직접 인용되지는 않으므로 '그리스도께서 이 일을 이루셨다'고 단정하지 않고 결만 짚는다."
+  },
+  "judgment": [],
+  "hearers": {
+    "then": "가나안 땅에 들어가 농사를 지을 이스라엘 백성, 곧 땅을 가지고 추수할 사람들",
+    "seat": "읽는 사람은 밭 주인(가진 자)의 자리에 서서 듣는다. 동시에 '너희도 애굽에서 나그네였다'는 말 앞에서는 한때 약자였던 자리에도 선다"
+  },
+  "speech": [],
+  "materials": [
+    {
+      "id": "m0",
+      "kind": "history",
+      "title": "프랑스의 이삭줍기 권리(glanage)",
+      "fits": "hook",
+      "source": {
+        "label": "France Pittoresque, '르 글라나주: 앙리 2세 때 정해진 오랜 관습, 지금도 유효하다'",
+        "url": "https://www.france-pittoresque.com/spip.php?article14602",
+        "quote": "la loi de Moïse prescrivant ainsi aux Hébreux de laisser le pauvre, la veuve, l'orphelin et l'étranger glaner dans les champs",
+        "checked": "페이지를 열어 1554년 앙리 2세 왕령 10조 전문과, 그 권리가 모세의 법(신명기 24:19-21, 레위기 19:9-10)에서 왔다는 설명, 지금도 폐지되지 않았다는 사실을 확인함"
+      },
+      "facts": [
+        "1554년 앙리 2세의 왕령 10조가 프랑스 법에서 이삭줍기(glanage)의 첫 기록이다",
+        "그 왕령은 추수가 끝난 뒤에만, 베는 힘이 없는 노인과 장애인과 어린아이에게 이삭줍기를 허용했다",
+        "이 권리는 1791년 법과 19세기 형법 471조에서 되풀이되었고, 1994년 새 형법 시행 뒤에도 1997년 9월 17일 프랑스 대법원(파기원) 형사부 판결(Bulletin n° 301)이 같은 조건으로 이 권리가 남아 있다고 확인했다"
+      ]
+    },
+    {
+      "id": "m1",
+      "kind": "report",
+      "title": "성 안드레 협회(Society of St. Andrew)의 이삭줍기 운동",
+      "fits": 1,
+      "source": {
+        "label": "U.S. Catholic, 'Resist today's throwaway culture with this ancient practice'",
+        "url": "https://uscatholic.org/articles/202103/resist-todays-throwaway-culture-with-this-ancient-practice",
+        "quote": "Born of a spiritual partnership between two Methodist ministers living in Virginia, the society takes its name from the disciple who—in John's telling of the feeding of the multitude—brings the boy with his few fish and barley loaves to the attention of Jesus.",
+        "checked": "기사를 열어 신명기 24:19-21과 레위기 23:22를 직접 인용한 것, 1980년대에 두 감리교 목사가 세운 것, 2010년 한 행사에서 자원봉사자들이 감자 4만 파운드를 거둔 것을 확인함"
+      },
+      "facts": [
+        "성 안드레 협회는 1980년대부터 미국 농장에서 추수 뒤 남은 농산물을 모아 식품은행에 전한다",
+        "두 감리교 목사가 세웠고, 요한복음에서 소년의 빵과 물고기를 예수께 데려온 제자 안드레의 이름을 땄다",
+        "2010년 한 행사에서 자원봉사자들이 감자 4만 파운드(약 18톤)를 거두어 지역 식품 저장소로 보냈다"
+      ]
+    },
+    {
+      "id": "m2",
+      "kind": "report",
+      "title": "이스라엘의 식품구조 단체 레켓(Leket Israel)",
+      "fits": 2,
+      "source": {
+        "label": "J-Wire, Leket Israel 설립자 Joseph Gitler 인터뷰",
+        "url": "https://www.jwire.com.au/israels-food-rescuer-to-spearhead-vic-jnf-blue-box-campaign/",
+        "quote": "There are three commandments, in the bible: Leket, Shikhhah and Pe'ah which talk about leaving a corner of the field for the poor.",
+        "checked": "인터뷰 페이지를 열어 '레켓'이라는 이름이 성경의 세 규례(레켓, 쉬키카, 페아)에서 왔다는 설립자의 말을 확인함"
+      },
+      "facts": [
+        "2003년 조셉 기틀러가 세운 레켓 이스라엘은 밭과 과수원에서 남는 과일·채소를 거두어 가난한 사람에게 전하는 이스라엘 최대의 식품구조 단체다",
+        "단체 이름 '레켓'은 성경의 세 규례 가운데 '이삭줍기'를 뜻하는 히브리어에서 왔다",
+        "레켓은 해마다 수만 톤의 농산물을 농장에서 거두어 수십만 명에게 전한다"
+      ]
+    },
+    {
+      "id": "m3",
+      "kind": "person",
+      "title": "해리엇 터브먼, 자유를 얻은 뒤 되돌아가 남을 건진 사람",
+      "fits": 0,
+      "source": {
+        "label": "BBC News, 'Harriet Tubman: Former slave who risked all to save others'",
+        "url": "https://www.bbc.com/news/business-36099791",
+        "quote": "Tubman would go on to help at least 70 people - family, friends, and strangers - escape slavery in this way, taking enormous risks with her own hard-won freedom.",
+        "checked": "기사를 열어 터브먼이 1849년 종살이에서 탈출한 뒤, 적어도 70명을 구하러 되돌아간 사실과, 노예제 폐지론자 윌리엄 로이드 개리슨이 그녀를 '애굽에서 유대인들을 이끌어 낸 예언자'를 따서 '모세'라 부른 사실을 확인함"
+      },
+      "facts": [
+        "해리엇 터브먼은 1849년 메릴랜드의 농장에서 탈출해 자유를 얻었다",
+        "그 뒤 그녀는 적어도 70명의 가족과 친구와 낯선 사람을 구하러 다시 위험한 길을 되돌아갔다",
+        "노예제 폐지론자 윌리엄 로이드 개리슨은 그녀를 애굽에서 백성을 이끌어 낸 예언자의 이름을 따 '모세'라 불렀다"
+      ]
+    }
+  ],
+  "storySearch": [
+    {
+      "for": "hook",
+      "queries": [
+        "이삭줍기 권리 역사 프랑스",
+        "gleaning law history Moses Deuteronomy"
+      ],
+      "opened": [
+        {
+          "url": "https://www.france-pittoresque.com/spip.php?article14602",
+          "title": "Glanage (Le): pratique ancestrale encadrée sous Henri II et toujours en vigueur",
+          "verdict": "씀",
+          "material": "m0"
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/Glanage",
+          "title": "Glanage — Wikipédia",
+          "verdict": "버림",
+          "why": "france-pittoresque가 더 구체적인 원문 인용과 연대를 담고 있어 그것을 대표 출처로 씀"
+        }
+      ]
+    },
+    {
+      "for": 0,
+      "queries": [
+        "former slave rescued others freedom",
+        "노예에서 풀려난 뒤 다른 사람을 구한 사람 실화"
+      ],
+      "opened": [
+        {
+          "url": "https://www.bbc.com/news/business-36099791",
+          "title": "Harriet Tubman: Former slave who risked all to save others",
+          "verdict": "씀",
+          "material": "m3"
+        },
+        {
+          "url": "https://freetheslaves.net/from-victim-to-liberator-the-story-of-munnu-part-1/",
+          "title": "From Victim to Liberator: The Story of Munnu",
+          "verdict": "버림",
+          "why": "원출처가 단체 자체 블로그라 다시 열어 볼 수 있는 보도 성격이 약하고, 본문의 '기억하라'와 바로 맞물리는 상징성(모세라는 별명)이 없어 더 약함"
+        }
+      ]
+    },
+    {
+      "for": 1,
+      "queries": [
+        "gleaning charity modern harvest poor",
+        "이삭줍기 현대 자선 단체 농산물"
+      ],
+      "opened": [
+        {
+          "url": "https://uscatholic.org/articles/202103/resist-todays-throwaway-culture-with-this-ancient-practice",
+          "title": "Resist today's throwaway culture with this ancient practice",
+          "verdict": "씀",
+          "material": "m1"
+        },
+        {
+          "url": "https://give.org/charity-reviews/human-services/society-of-st-andrew-in-big-island-va-9999-4004",
+          "title": "Society of St. Andrew charity review",
+          "verdict": "버림",
+          "why": "단체 개요는 확인되지만 본문의 신명기 인용과 이야기성은 uscatholic.org 기사가 더 충실함"
+        }
+      ]
+    },
+    {
+      "for": 2,
+      "queries": [
+        "Leket Israel biblical gleaning olives grapes",
+        "레켓 이스라엘 성경 이삭줍기"
+      ],
+      "opened": [
+        {
+          "url": "https://www.jwire.com.au/israels-food-rescuer-to-spearhead-vic-jnf-blue-box-campaign/",
+          "title": "Israel's food rescuer to spearhead Vic JNF Blue Box campaign",
+          "verdict": "씀",
+          "material": "m2"
+        },
+        {
+          "url": "https://www.leket.org/en/about-leket",
+          "title": "About the Organization - Leket Israel",
+          "verdict": "버림",
+          "why": "공식 소개 페이지는 열렸으나 '레켓, 쉬키카, 페아' 세 규례를 직접 언급하지 않아 인터뷰 기사를 대표 출처로 씀"
+        }
+      ]
+    }
+  ]
+}

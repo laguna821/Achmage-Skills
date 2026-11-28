@@ -1,0 +1,48 @@
+{
+  "status": "ok",
+  "errors": [],
+  "warnings": [
+    "recap의 줄들이 같은 말머리나 같은 끝말로 묶이면 기억에 남습니다.",
+    "성경 안의 횟수나 '처음', '전에 없던', '유일', '가장'을 단정한 문장입니다. usage.py로 센 결과와 하나씩 맞춰 보십시오(책 이름과 범위까지): 성경 전체에 여덟 번뿐 나오는데, 레위기 23장에서는 제사장에게 바치는 첫 이삭단을 가리키 / '오메르'라는 낱말은 성경에 여덟 번뿐 나옵니다"
+  ],
+  "stats": {
+    "chars": 7503,
+    "sentences": 195,
+    "medianSentence": 33,
+    "longShare": 0.062,
+    "questionShare": 0.051,
+    "permissionShare": 0.021,
+    "address": 19,
+    "hedgesPer10k": 1.8,
+    "negationsPer1k": 5.6,
+    "evenShare": 0.497,
+    "reportingPer1k": 2.8,
+    "addressPer1k": 3.3,
+    "echoedParagraphs": 0,
+    "carriedOver": 0,
+    "shares": {
+      "들어가며": 0.146,
+      "첫째": 0.218,
+      "둘째": 0.307,
+      "셋째": 0.197,
+      "오늘": 0.081,
+      "맺으며": 0.052
+    },
+    "worldShare": 0.139,
+    "unknownWords": {
+      "blocked": 0,
+      "warned": 0
+    }
+  },
+  "share": {
+    "files": [
+      "og.png",
+      "apple-touch-icon.png",
+      "favicon.svg",
+      "share.json"
+    ],
+    "title": "남겨두는 사람 · 신명기 24:18-22",
+    "url": null,
+    "image": "https://laguna821.github.io/Achmage-Skills/Bible-Study/bnoc-passage-reader/assets/share/og-achmage-bnoc.png"
+  }
+}

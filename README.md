@@ -4,6 +4,11 @@
 
 ## 📦 수록 스킬
 
+### [Bible-Study/bnoc-passage-reader](Bible-Study): 성경 단락을 연구해 한 편의 설교 글과 한 장씩 넘기는 읽기 화면으로 (1.2.0)
+
+성경 장절이나 VerseDrop 노트를 받아 그 절이 속한 단락을 연구하고 한 편의 설교로 건넵니다. 처음 들은 사람들의 자리, 그리스어와 히브리어 낱말, 앞뒤 절과 함께 읽을 본문, 가톨릭·장로교·루터교·감리교가 함께 고백해 온 것을 거쳐, 웹에서 찾아 출처를 연 이야기와 물음과 권면으로 맺습니다. 화면 주소를 카카오톡에 붙이면 썸네일과 제목이 미리보기로 뜨는 나눔 세트가 함께 나옵니다. 검사기가 지어낸 장면, 지어낸 하나님의 말, 본문에 없는 조건을 막고, 쓴 사람이 아닌 검토자의 도장이 없으면 화면을 만들지 않습니다. Claude Code, Codex, Gemini CLI에서 파이썬 3.10 이상과 웹 검색으로 돕니다. 공개판에는 한국어 성경 본문과 설교 자료가 없어 본문은 공식 사이트에서 받아 옵니다.
+→ [설치·사용 안내](Bible-Study/README.md) · [설치 ZIP](Bible-Study/downloads/bnoc-passage-reader-1.2.0.zip) · [예시 화면](https://laguna821.github.io/Achmage-Skills/Bible-Study/bnoc-passage-reader/examples/deu-24-18-22/out/reading.html) · [검증 범위](Bible-Study/VALIDATION.md)
+
 ### [Video-Script/achmage-video-script](Video-Script): 내레이션 없는 화면 문장 영상 대본과 가편집 시트 (1.3.0)
 
 EBS 지식채널e처럼 화면 문장과 장면만으로 한 편을 완결하는 영상의 대본을 씁니다. 갈래 8개의 비트 시트, 한 문장을 여러 카드에 나누는 카드 규격, 카드마다 맞춘 장면 제안과 제작 인계 칸, 자동 검수 61항목, 실제 시간대로 재생되는 오프라인 가편집 시트, 규칙의 근거가 된 27개 채널 159편의 사례집과 조사 원자료(화면 문장 원문 로그, 자막 전사)를 포함합니다. 1.3.0부터 이야깃거리를 찾는 질문 모음과 그 근거인 취재 사례집 117건, 받침 판정표로 걸린 카드만 고치는 절차가 들어 있습니다. 한국어와 영어 대본을 씁니다. 렌더는 하지 않고 [Motion Art Director](Video-Production/motion-art-director)에 넘깁니다. Python 표준 라이브러리만 씁니다.
@@ -95,6 +100,7 @@ npx skills add laguna821/Achmage-Skills
 /plugin marketplace add laguna821/Achmage-Skills
 /plugin install hallym-poster-system@achmage-skills
 /plugin install achmage-portfolio-site@achmage-skills
+/plugin install bnoc-passage-reader@achmage-skills
 /plugin install apple-hig-design@achmage-skills
 /plugin install raw-5-html@achmage-skills
 /plugin install component-consulting-v3@achmage-skills

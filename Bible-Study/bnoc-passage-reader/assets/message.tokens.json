@@ -1,0 +1,23 @@
+{
+  "note": "설교 화면의 색. 값은 휴먼 볼트 팔레트(https://human-vault-wine-rose.achmage2.chatgpt.site/)가 각 팔레트로 짜 준 밝은·어두운 화면에서 옮겼다. 고친 값은 references/design.md에 적는다. 바꾼 뒤에는 python scripts/design.py check.",
+  "light": {
+    "from": {"id": "aww-cmcc", "name": "CMCC", "source": "awwwards"},
+    "colors": {
+      "paper": "#FFFFFF", "surface": "#F0F1F2", "ink": "#030609", "soft": "#606264", "line": "#CFD1D4",
+      "accent": "#12263B", "link": "#12263B", "solid": "#12263B", "on-solid": "#FFFFFF",
+      "tag": "#D8DBDD", "tag-ink": "#12263B",
+      "bar": "#12263B", "bar-ink": "#FFFFFF", "bar-soft": "#A6BACC", "bar-line": "#2C4257",
+      "mark": "#A6BACC", "on-mark": "#12263B", "focus": "#12263B"
+    }
+  },
+  "dark": {
+    "from": {"id": "dark-posting-kintsugi", "name": "Posting · Kintsugi", "source": "terminal-dark"},
+    "colors": {
+      "paper": "#1B1A18", "surface": "#242220", "ink": "#ECE6DA", "soft": "#ACA496", "line": "#4D4942",
+      "accent": "#E2B964", "link": "#93AEE0", "solid": "#E2B964", "on-solid": "#090704",
+      "tag": "#36332E", "tag-ink": "#ECE6DA",
+      "bar": "#242220", "bar-ink": "#ECE6DA", "bar-soft": "#ACA496", "bar-line": "#4D4942",
+      "mark": "#E2B964", "on-mark": "#090704", "focus": "#E2B964"
+    }
+  }
+}

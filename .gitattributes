@@ -16,3 +16,6 @@
 
 # Preserve the exact story research skill and ZIP manifest bytes.
 /Story-Research/** -text
+
+# Preserve the exact Bible study skill and ZIP manifest bytes.
+/Bible-Study/** -text

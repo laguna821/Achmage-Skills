@@ -1,0 +1,29 @@
+{
+  "morphgnt.zip": {
+    "from": "https://github.com/morphgnt/sblgnt",
+    "revision": "aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+    "license": "CC BY-SA 3.0 (MorphGNT), SBLGNT CC BY 4.0"
+  },
+  "morphhb.zip": {
+    "from": "https://github.com/openscriptures/morphhb",
+    "revision": "6a5db284c715c18b239422e57bb89684e6a19f00",
+    "license": "CC BY 4.0 (OSHB), WLC public domain"
+  },
+  "bibles/KJV.json": {
+    "from": "https://ebible.org/Scriptures/eng-kjv_vpl.zip",
+    "sha256": "0017af3b36d1d95b413f2f2092370562f0aea0b7b488585493bb8f94c78d06bc",
+    "license": "public domain (eBible.org)"
+  },
+  "bibles/GAE.json": {
+    "from": "사용자가 가진 VerseDrop 사용자 번역 파일",
+    "sha256": "8a5a578b097a616faa92ad2d162fc58b04dfed14dd3b1f947fcec82d2f057ad3",
+    "license": "성경전서 개역개정판 © 대한성서공회. 개인이 가진 사본이며 다시 배포하지 않는다."
+  },
+  "bibles/CBCK.json": {
+    "from": "사용자가 받아 둔 장별 Markdown (github.com/kenshin579/app-korean-catholic-bible, 주교회의 사이트를 긁어 만든 것)",
+    "sourceSha256": "8af839ce844edccf7317d1ccaee1b81556bb7376c28dcc9c4aa7d7b217c598a5",
+    "chapters": 1328,
+    "verses": 35567,
+    "license": "성경 © 한국천주교주교회의. 개인이 가진 사본이며 다시 배포하지 않는다. 공식 원문보다 오래된 판이라 띄어쓰기가 다른 절이 있다."
+  }
+}

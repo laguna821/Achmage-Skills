@@ -1,0 +1,73 @@
+GEN	gen	Gn	50	창세기	창세기,창,Genesis
+EXO	exo	Ex	40	탈출기	출애굽기,출,탈출,Exodus
+LEV	lev	Lv	27	레위기	레위기,레,Leviticus
+NUM	num	Nm	36	민수기	민수기,민,Numbers
+DEU	deu	Dt	34	신명기	신명기,신,Deuteronomy,Deut
+JOS	jos	Jos	24	여호수아기	여호수아,수,Joshua
+JDG	jdg	Jgs	21	판관기	사사기,삿,판관,Judges
+RUT	rut	Ru	4	룻기	룻기,룻,Ruth
+1SA	1sa	1Sm	31	사무엘기 상권	사무엘상,삼상,1 Samuel,1 Sam
+2SA	2sa	2Sm	24	사무엘기 하권	사무엘하,삼하,2 Samuel,2 Sam
+1KI	1ki	1Kgs	22	열왕기 상권	열왕기상,왕상,1 Kings
+2KI	2ki	2Kgs	25	열왕기 하권	열왕기하,왕하,2 Kings
+1CH	1ch	1Chr	29	역대기 상권	역대상,대상,1 Chronicles
+2CH	2ch	2Chr	36	역대기 하권	역대하,대하,2 Chronicles
+EZR	ezr	Ezr	10	에즈라기	에스라,스,에즈,Ezra
+NEH	neh	Neh	13	느헤미야기	느헤미야,느,Nehemiah
+TOB	-	Tb	14	토빗기	토빗,토비트,토비트서,토비,Tobit
+JDT	-	Jdt	16	유딧기	유딧,유딧서,Judith
+EST	est	Est	10	에스테르기	에스더,에스델,에,에스테르,에스테르기그리스어,에스더부록,ESG,Esther
+1MA	-	1Mc	16	마카베오기 상권	마카베오기상,마카베오1서,마카상,1마카,1 Maccabees,1 Macc
+2MA	-	2Mc	15	마카베오기 하권	마카베오기하,마카베오2서,마카하,2마카,2 Maccabees,2 Macc
+JOB	job	Jb	42	욥기	욥기,욥,Job
+PSA	psa	Ps	150	시편	시편,시,Psalm,Psalms,Psa
+PRO	pro	Prv	31	잠언	잠언,잠,Proverbs,Prov
+ECC	ecc	Eccl	12	코헬렛	전도서,전,코헬,Ecclesiastes
+SNG	sng	Sng	8	아가	아가,아,Song,Song of Songs,Song of Solomon
+WIS	-	Wis	19	지혜서	지혜,솔로몬의지혜,Wisdom,Wisdom of Solomon
+SIR	-	Sir	51	집회서	집회,시락,벤시라,Sirach,Ecclesiasticus
+ISA	isa	Is	66	이사야서	이사야,사,Isaiah
+JER	jer	Jer	52	예레미야서	예레미야,렘,Jeremiah
+LAM	lam	Lam	5	애가	예레미야애가,애,Lamentations
+BAR	-	Bar	6	바룩서	바룩,Baruch
+EZK	ezk	Ez	48	에제키엘서	에스겔,겔,에제,Ezekiel
+DAN	dan	Dn	14	다니엘서	다니엘,단,다니,Daniel
+HOS	hos	Hos	14	호세아서	호세아,호,Hosea
+JOL	jol	Jl	4	요엘서	요엘,욜,Joel
+AMO	amo	Am	9	아모스서	아모스,암,Amos
+OBA	oba	Ob	1	오바드야서	오바댜,옵,오바드야,Obadiah
+JON	jnh	Jon	4	요나서	요나,욘,Jonah
+MIC	mic	Mi	7	미카서	미가,미,미카,Micah
+NAM	nam	Na	3	나훔서	나훔,나,Nahum
+HAB	hab	Hb	3	하바쿡서	하박국,합,하바,Habakkuk
+ZEP	zep	Zep	3	스바니야서	스바냐,습,스바,Zephaniah
+HAG	hag	Hg	2	하까이서	학개,학,하까,Haggai
+ZEC	zec	Zec	14	즈카르야서	스가랴,슥,즈카,Zechariah
+MAL	mal	Mal	3	말라키서	말라기,말,말라키,Malachi
+MAT	mat	Mt	28	마태오 복음서	마태복음,마,마태오,Matthew,Matt
+MRK	mrk	Mk	16	마르코 복음서	마가복음,막,마르코,Mark
+LUK	luk	Lk	24	루카 복음서	누가복음,눅,루카,Luke
+JHN	jhn	Jn	21	요한 복음서	요한복음,요,요한,John
+ACT	act	Acts	28	사도행전	사도행전,행
+ROM	rom	Rom	16	로마 신자들에게 보낸 서간	로마서,롬,로마,Romans
+1CO	1co	1Cor	16	코린토 신자들에게 보낸 첫째 서간	고린도전서,고전,1코린,1 Corinthians,1 Cor
+2CO	2co	2Cor	13	코린토 신자들에게 보낸 둘째 서간	고린도후서,고후,2코린,2 Corinthians,2 Cor
+GAL	gal	Gal	6	갈라티아 신자들에게 보낸 서간	갈라디아서,갈,갈라,Galatians
+EPH	eph	Eph	6	에페소 신자들에게 보낸 서간	에베소서,엡,에페, Ephesians
+PHP	php	Phil	4	필리피 신자들에게 보낸 서간	빌립보서,빌,필리,Philippians
+COL	col	Col	4	콜로새 신자들에게 보낸 서간	골로새서,골,콜로,Colossians
+1TH	1th	1Thes	5	테살로니카 신자들에게 보낸 첫째 서간	데살로니가전서,살전,1테살,1 Thessalonians,1 Thess
+2TH	2th	2Thes	3	테살로니카 신자들에게 보낸 둘째 서간	데살로니가후서,살후,2테살,2 Thessalonians,2 Thess
+1TI	1ti	1Tm	6	티모테오에게 보낸 첫째 서간	디모데전서,딤전,1티모,1 Timothy,1 Tim
+2TI	2ti	2Tm	4	티모테오에게 보낸 둘째 서간	디모데후서,딤후,2티모,2 Timothy,2 Tim
+TIT	tit	Ti	3	티토에게 보낸 서간	디도서,딛,티토,Titus
+PHM	phm	Phlm	1	필레몬에게 보낸 서간	빌레몬서,몬,필레,Philemon
+HEB	heb	Heb	13	히브리인들에게 보낸 서간	히브리서,히,히브,Hebrews
+JAS	jas	Jas	5	야고보 서간	야고보서,약,야고,James
+1PE	1pe	1Pt	5	베드로의 첫째 서간	베드로전서,벧전,1베드,1 Peter,1 Pet
+2PE	2pe	2Pt	3	베드로의 둘째 서간	베드로후서,벧후,2베드,2 Peter,2 Pet
+1JN	1jn	1Jn	5	요한의 첫째 서간	요한일서,요한1서,요일,1 John
+2JN	2jn	2Jn	1	요한의 둘째 서간	요한이서,요한2서,요이,2 John
+3JN	3jn	3Jn	1	요한의 셋째 서간	요한삼서,요한3서,요삼,3 John
+JUD	jud	Jude	1	유다 서간	유다서,유
+REV	rev	Rv	22	요한 묵시록	요한계시록,계,묵시,Revelation

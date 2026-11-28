@@ -5,8 +5,8 @@
     "email": "laguna821@gmail.com"
   },
   "metadata": {
-    "description": "안창현 (Achmage) 의 Claude 스킬 모음 - image-embedded HTML 덱, 카드뉴스, 화이트보드 영상, corpus 기반 component consulting v3 + render-audit QA 등. Motion Art Director 모션그래픽 제작 포함. Achmage Field Guide 스타일의 포트폴리오·학습 사이트 제작 포함. Apple HIG 기준 앱·웹 제품 UI 기획·구현·검토(apple-hig-design) 포함. 내레이션 없는 화면 문장 영상 대본·가편집 시트(achmage-video-script) 포함. 영상 대본 초고의 받침 취재(achmage-story-research) 포함.",
-    "version": "1.10.0"
+    "description": "안창현 (Achmage) 의 Claude 스킬 모음 - image-embedded HTML 덱, 카드뉴스, 화이트보드 영상, corpus 기반 component consulting v3 + render-audit QA 등. Motion Art Director 모션그래픽 제작 포함. Achmage Field Guide 스타일의 포트폴리오·학습 사이트 제작 포함. Apple HIG 기준 앱·웹 제품 UI 기획·구현·검토(apple-hig-design) 포함. 내레이션 없는 화면 문장 영상 대본·가편집 시트(achmage-video-script) 포함. 영상 대본 초고의 받침 취재(achmage-story-research) 포함. 성경 단락을 연구해 설교 글과 한 장씩 넘기는 읽기 화면을 만드는 BNOC 성경 읽기(bnoc-passage-reader) 포함.",
+    "version": "1.11.0"
   },
   "plugins": [
     {
@@ -258,6 +258,28 @@
         "영상 대본",
         "fact-check",
         "sourcing"
+      ]
+    },
+    {
+      "name": "bnoc-passage-reader",
+      "source": "./Bible-Study",
+      "description": "Study a Bible passage and hand it over as one Korean sermon (BNOC 성경 읽기): the paragraph around a verse, the world of the text, Greek and Hebrew words, cross references, what four church traditions confess, real stories found on the web with opened sources, then a Markdown sermon and a step-by-step mobile HTML screen with KakaoTalk link-preview tags and thumbnail. The checker blocks invented scenes and words the text does not say, and nothing is rendered until another reviewer seals it. Runs in Claude Code, Codex or Gemini CLI with Python 3.10+ and web search; Korean Bible text is fetched from the official sites.",
+      "version": "1.2.0",
+      "author": {
+        "name": "laguna821"
+      },
+      "homepage": "https://github.com/laguna821/Achmage-Skills/tree/main/Bible-Study",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "skill",
+        "bible",
+        "bible-study",
+        "sermon",
+        "성경",
+        "설교",
+        "묵상",
+        "BNOC"
       ]
     }
   ]
