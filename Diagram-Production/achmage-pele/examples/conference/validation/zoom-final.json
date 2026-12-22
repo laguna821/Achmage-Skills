@@ -1,0 +1,56 @@
+[
+  {
+    "client": 321,
+    "minPlot": 18.4,
+    "scroll": 1324,
+    "svg": 1280,
+    "tabIndex": 0,
+    "viewport": 375,
+    "theme": "light"
+  },
+  {
+    "client": 321,
+    "minPlot": 18.4,
+    "scroll": 1324,
+    "svg": 1280,
+    "tabIndex": 0,
+    "viewport": 375,
+    "theme": "dark"
+  },
+  {
+    "client": 713,
+    "minPlot": 18.4,
+    "scroll": 1324,
+    "svg": 1280,
+    "tabIndex": 0,
+    "viewport": 768,
+    "theme": "light"
+  },
+  {
+    "client": 713,
+    "minPlot": 18.4,
+    "scroll": 1324,
+    "svg": 1280,
+    "tabIndex": 0,
+    "viewport": 768,
+    "theme": "dark"
+  },
+  {
+    "client": 1381,
+    "minPlot": 19.2202734375,
+    "scroll": 1381,
+    "svg": 1337.0625,
+    "tabIndex": 0,
+    "viewport": 1440,
+    "theme": "light"
+  },
+  {
+    "client": 1381,
+    "minPlot": 19.2202734375,
+    "scroll": 1381,
+    "svg": 1337.0625,
+    "tabIndex": 0,
+    "viewport": 1440,
+    "theme": "dark"
+  }
+]

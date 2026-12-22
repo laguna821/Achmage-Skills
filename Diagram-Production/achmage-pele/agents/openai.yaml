@@ -1,0 +1,6 @@
+interface:
+  display_name: "Achmage Pele"
+  short_description: "SameTone 도식 제작과 웹·발표·한글 보고서 연계"
+  default_prompt: "$achmage-pele로 원자료를 보존하면서 읽기 쉬운 도식을 만들어줘."
+policy:
+  allow_implicit_invocation: true

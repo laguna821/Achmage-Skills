@@ -1,0 +1,5 @@
+xychart-beta
+ title "RPH effect by initial skill — point estimates only"
+ x-axis ["Q1", "Q2", "Q3", "Q4", "Q5"]
+ y-axis "Resolutions/hour" 0 --> 0.8
+ bar [0.527, 0.315, 0.302, 0.261, 0.015]

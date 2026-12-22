@@ -1,0 +1,4 @@
+node_modules/
+achmage-pele/out/
+__pycache__/
+*.pyc

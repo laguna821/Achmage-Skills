@@ -1,0 +1,6482 @@
+[
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.875,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.78125
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 556.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.7253731947678785,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.5356140136719
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93748474121097,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.1868896484375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 11.010416984558104,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 174
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 9.677565354567308,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61669921875,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 432.1242065429687
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432,
+      "w": 768,
+      "x": 0,
+      "y": 329.1873779296875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 11.697916984558104,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 178.9375
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 618.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 7.099493760329026,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.9504852294922
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.9166259765625,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.50150680541992
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.4375,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.3541717529297
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 18.145432692307693,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78125,
+      "w": 1272,
+      "x": 84,
+      "y": 324.2852478027344
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 130.23574829101562
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 5.046875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 265.40625
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 465.7708435058594,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 132.78125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 5.28125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 256.6927185058594
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 471.8645935058594,
+      "w": 374,
+      "x": 8,
+      "y": 124.06771087646484
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.046875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 333.7395935058594
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 465.7708435058594,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 201.11459350585935
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "light",
+      "id": "methods"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 11.1875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 372.4635620117187
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 522.5729370117188,
+      "w": 752,
+      "x": 8,
+      "y": 278.71356201171875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.9791717529297
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 535.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 56.19791793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347344689002403,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.8597412109375,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.7196960449219
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93753051757812,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.41314697265625
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 174.27084350585938
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 56.27083587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.903360126201923,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61669921875,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 432.12353515625
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432.00006103515625,
+      "w": 768,
+      "x": 0,
+      "y": 329.18780517578125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 179.02084350585938
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 618.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56.08333587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.5315342595027035,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.5968475341797
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.9166564941406,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.01540756225586
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.08334350585935
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 55.72916793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693798076923077,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78125,
+      "w": 1272,
+      "x": 84,
+      "y": 324.28680419921875
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 131.1085205078125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 285.24481201171875
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 503.84375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 113.74479675292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 286.9270935058594
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 489.1458435058594,
+      "w": 374,
+      "x": 8,
+      "y": 115.42708587646484
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 353.578125
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 503.84375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 182.078125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "light",
+      "id": "outcomes"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 372.4635620117187
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 522.5729370117188,
+      "w": 752,
+      "x": 8,
+      "y": 278.71356201171875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 222.4375
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 568.7916870117188,
+      "w": 360,
+      "x": 0,
+      "y": 56.0625
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347344689002403,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.8597412109375,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.8593444824219
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.9375,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.5985107421875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 173.875
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 55.875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.903361745981071,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.6167449951172,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 432.1236572265625
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432.0000915527344,
+      "w": 768,
+      "x": 0,
+      "y": 328.81097412109375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 179.1041717529297
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56.16666793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.531534799429086,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.58685302734375,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.80581665039062
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.9166564941406,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.29185104370117
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.4791717529297
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 56.125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693800236628604,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78131103515625,
+      "w": 1272,
+      "x": 84,
+      "y": 324.8200378417969
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810.0001220703125,
+      "w": 1440,
+      "x": 0,
+      "y": 131.81668090820312
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 293.88543701171875
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 83.51042175292969
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 285.171875
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 570.40625,
+      "w": 374,
+      "x": 8,
+      "y": 74.796875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 362.21875
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 151.84375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "light",
+      "id": "heterogeneity"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 372.4635620117187
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 522.5729370117188,
+      "w": 752,
+      "x": 8,
+      "y": 278.71356201171875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.96875
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 556.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 56.1875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347343339186448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.8589782714844
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93748474121097,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.5970458984375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 174.14584350585938
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 56.14583587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.903360126201923,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61669921875,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 431.8388671875
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432.0000915527344,
+      "w": 768,
+      "x": 0,
+      "y": 328.81292724609375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 178.8541717529297
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 55.91666793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.5315342595027035,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.80560302734375
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.91668701171875,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.29106140136719
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.20834350585935
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 55.85416793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693798076923077,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78125,
+      "w": 1272,
+      "x": 84,
+      "y": 325.51043701171875
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 132.9457244873047
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 274.44793701171875
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 102.94792175292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 265.734375
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 531.53125,
+      "w": 374,
+      "x": 8,
+      "y": 94.234375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 342.78125
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 171.28125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "light",
+      "id": "robustness"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 362.0677185058594
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 543.3646240234375,
+      "w": 752,
+      "x": 8,
+      "y": 268.3177185058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.5
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 577.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 55.71875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347343339186448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.720458984375
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93748474121097,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.4128723144531
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 173.75
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 55.75
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.90335904634916,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61666870117188,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 431.8388366699219
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432,
+      "w": 768,
+      "x": 0,
+      "y": 328.80859375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 178.6041717529297
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 55.66666793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.5315342595027035,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.80612182617188
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.91668701171875,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.291297912597656
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.6041717529297
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 56.25
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693798076923077,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78125,
+      "w": 1272,
+      "x": 84,
+      "y": 325.51043701171875
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 132.94627380371094
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 274.44793701171875
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 102.94792175292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 265.734375
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 531.53125,
+      "w": 374,
+      "x": 8,
+      "y": 94.234375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 342.78125
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 171.28125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "light",
+      "id": "specifications"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 351.2708435058594
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.9583740234375,
+      "w": 752,
+      "x": 8,
+      "y": 257.5208435058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.265000000000001,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 318.625
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 631.7916870117188,
+      "w": 360,
+      "x": 0,
+      "y": 152.25
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.103401465782752,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.8596649169922,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.71978759765625
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93753051757812,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.412841796875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 11.891250343322753,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 497.3541870117187
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 379.3541870117187
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.451770582932692,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61669921875,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 431.8392028808594
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432,
+      "w": 768,
+      "x": 0,
+      "y": 328.81158447265625
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 12.633750343322754,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 179.02084350585938
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56.08333587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 7.667453261155348,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 135.58786010742188
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.9166564941406,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 59.874900817871094
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 17.752499999999998,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 353.01043701171875
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 866.0729370117188,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 105.97917175292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 19.597066040039063,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.7812194824219,
+      "w": 1272,
+      "x": 84,
+      "y": 324.8206787109375
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 131.81756591796875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 5.450625,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 293.88543701171875
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 83.51042175292969
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 5.703749999999999,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 265.734375
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 531.53125,
+      "w": 374,
+      "x": 8,
+      "y": 94.234375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.450625,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 362.21875
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 151.84375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "light",
+      "id": "translation"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 12.0825,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 351.2708435058594
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.9583740234375,
+      "w": 752,
+      "x": 8,
+      "y": 257.5208435058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.875,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.78125
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 556.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.7253731947678785,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.30810546875
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.9375457763672,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 330.9256591796875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 11.010416984558104,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 174
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 9.677564180814304,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61666870117188,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 431.8381042480469
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432,
+      "w": 768,
+      "x": 0,
+      "y": 328.80767822265625
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 11.697916984558104,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 178.9375
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 618.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 7.099493760329026,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.5968475341797
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.91668701171875,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.01354217529297
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.4375,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.3541717529297
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 56
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 18.145431518554688,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.7812194824219,
+      "w": 1272,
+      "x": 84,
+      "y": 321.7105712890625
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 128.20567321777344
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 5.046875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 265.40625
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 465.7708435058594,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 132.78125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 5.28125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 256.6927185058594
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 471.8645935058594,
+      "w": 374,
+      "x": 8,
+      "y": 124.06771087646484
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.046875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 333.7395935058594
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 465.7708435058594,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 201.11459350585935
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "dark",
+      "id": "methods"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 11.1875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 372.4635620117187
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "methods",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 522.5729370117188,
+      "w": 752,
+      "x": 8,
+      "y": 278.71356201171875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.9791717529297
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 535.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 56.19791793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347343339186448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.72021484375
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.9375457763672,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.4137878417969
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 174.27084350585938
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 56.27083587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.903361745981071,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.6167449951172,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 431.8389892578125
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432,
+      "w": 768,
+      "x": 0,
+      "y": 328.810546875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 179.02084350585938
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 618.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56.08333587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.5315342595027035,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.59652709960938
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.9166564941406,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.01441955566406
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.08334350585935
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 55.72916793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693798076923077,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78125,
+      "w": 1272,
+      "x": 84,
+      "y": 324.8196716308594
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 131.81614685058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 285.24481201171875
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 503.84375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 113.74479675292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 286.9270935058594
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 489.1458435058594,
+      "w": 374,
+      "x": 8,
+      "y": 115.42708587646484
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 353.578125
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 503.84375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 182.078125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "dark",
+      "id": "outcomes"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 372.4635620117187
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "outcomes",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 522.5729370117188,
+      "w": 752,
+      "x": 8,
+      "y": 278.71356201171875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 222.4375
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 568.7916870117188,
+      "w": 360,
+      "x": 0,
+      "y": 56.0625
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347343339186448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.8594970703125
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93748474121097,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.5984191894531
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 173.875
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 55.875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.903360126201923,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61669921875,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 430.464599609375
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 431.9999694824219,
+      "w": 768,
+      "x": 0,
+      "y": 327.2565612792969
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 179.1041717529297
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56.16666793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.531533719576323,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868225097656,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.59678649902344
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.9166564941406,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.015968322753906
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.4791717529297
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 56.125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693796997070315,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.7812194824219,
+      "w": 1272,
+      "x": 84,
+      "y": 324.2870788574219
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 131.11038208007812
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 293.88543701171875
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 83.51042175292969
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 285.171875
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 570.40625,
+      "w": 374,
+      "x": 8,
+      "y": 74.796875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 362.21875
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 151.84375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "dark",
+      "id": "heterogeneity"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 372.4635620117187
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "heterogeneity",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 522.5729370117188,
+      "w": 752,
+      "x": 8,
+      "y": 278.71356201171875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.96875
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 556.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 56.1875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347343339186448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.7194213867187
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.9375,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.41363525390625
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 174.14584350585938
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 56.14583587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.90335904634916,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61666870117188,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 431.8395690917969
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432,
+      "w": 768,
+      "x": 0,
+      "y": 328.34716796875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 178.8541717529297
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 55.91666793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.531534799429086,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.58685302734375,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.59658813476562
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.91668701171875,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.016357421875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.20834350585935
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 55.85416793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693800236628604,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78131103515625,
+      "w": 1272,
+      "x": 84,
+      "y": 324.28643798828125
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 131.10955810546875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 274.44793701171875
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 102.94792175292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 265.734375
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 531.53125,
+      "w": 374,
+      "x": 8,
+      "y": 94.234375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 342.78125
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 171.28125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "dark",
+      "id": "robustness"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 362.0677185058594
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "robustness",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 543.3646240234375,
+      "w": 752,
+      "x": 8,
+      "y": 268.3177185058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.485,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 188.5
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 577.1979370117188,
+      "w": 360,
+      "x": 0,
+      "y": 55.71875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.347343339186448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 381.8590087890625
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.9375,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.5977478027344
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.129583625793456,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 173.75
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 55.75
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.90335904634916,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61666870117188,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 430.99658203125
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432.0000915527344,
+      "w": 768,
+      "x": 0,
+      "y": 327.81243896484375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 10.762083625793457,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 178.6041717529297
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 55.66666793823242
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 6.5315342595027035,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.5868377685547,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 135.9772186279297
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.91668701171875,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 60.28324890136719
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.1225,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 231.6041717529297
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 794.3958740234375,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 56.25
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 16.693798076923077,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78125,
+      "w": 1272,
+      "x": 84,
+      "y": 322.7059631347656
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 129.24380493164062
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 274.44793701171875
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 102.94792175292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 4.85875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 265.734375
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 531.53125,
+      "w": 374,
+      "x": 8,
+      "y": 94.234375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.643125,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 342.78125
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 525.4375,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 171.28125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "dark",
+      "id": "specifications"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.2925,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 351.2708435058594
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "specifications",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.9583740234375,
+      "w": 752,
+      "x": 8,
+      "y": 257.5208435058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "read",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.265000000000001,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 126.75,
+      "w": 312,
+      "x": 24,
+      "y": 318.625
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 631.7916870117188,
+      "w": 360,
+      "x": 0,
+      "y": 152.25
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "present",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.103403050349309,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 122.85970306396484,
+      "w": 331.25,
+      "x": 22.041667938232425,
+      "y": 382.013671875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 210.93753051757812,
+      "w": 375,
+      "x": 0.1666666716337204,
+      "y": 331.83331298828125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "read",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 11.891250343322753,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 286.2708435058594,
+      "w": 704.6666870117188,
+      "x": 24,
+      "y": 497.3541870117187
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 616.9375,
+      "w": 752.6666870117188,
+      "x": 0,
+      "y": 379.3541870117187
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "present",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.451769315279448,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 251.61666870117188,
+      "w": 678.4000244140625,
+      "x": 44.80000305175781,
+      "y": 430.996826171875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 432.00006103515625,
+      "w": 768,
+      "x": 0,
+      "y": 328.3468017578125
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "read",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 12.633750343322754,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 304.1458435058594,
+      "w": 748.6666870117188,
+      "x": 24,
+      "y": 179.02084350585938
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 639.75,
+      "w": 796.6666870117188,
+      "x": 0,
+      "y": 56.08333587646485
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 812,
+      "h": 375,
+      "mode": "present",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      812,
+      375
+    ],
+    "collisions": [],
+    "minPlotPx": 7.667453894981971,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 184.58685302734375,
+      "w": 497.676513671875,
+      "x": 157.1617431640625,
+      "y": 136.8048553466797
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      812,
+      375
+    ],
+    "width": [
+      812,
+      812
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 316.91668701171875,
+      "w": 563.4074096679688,
+      "x": 124.29631042480467,
+      "y": 61.292476654052734
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "read",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 17.752499999999998,
+    "outside": [],
+    "plotDisplay": "inline",
+    "svg": {
+      "h": 427.375,
+      "w": 1052,
+      "x": 186.33334350585935,
+      "y": 353.01043701171875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "read",
+    "ready": "true",
+    "slide": {
+      "h": 866.0729370117188,
+      "w": 1100,
+      "x": 162.33334350585938,
+      "y": 105.97917175292967
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 1440,
+      "h": 1000,
+      "mode": "present",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      1440,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 19.597069842998796,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 471.78131103515625,
+      "w": 1272,
+      "x": 84,
+      "y": 322.7082214355469
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1440,
+      1440
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "present",
+    "ready": "true",
+    "slide": {
+      "h": 810,
+      "w": 1440,
+      "x": 0,
+      "y": 129.2421875
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 675,
+      "mode": "fit",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      675
+    ],
+    "collisions": [],
+    "minPlotPx": 5.450625,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 293.88543701171875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      375,
+      675
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 83.51042175292969
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 390,
+      "h": 664,
+      "mode": "fit",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      390,
+      664
+    ],
+    "collisions": [],
+    "minPlotPx": 5.703749999999999,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 137.3125,
+      "w": 338,
+      "x": 26,
+      "y": 265.734375
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      390,
+      664
+    ],
+    "width": [
+      390,
+      390
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 531.53125,
+      "w": 374,
+      "x": 8,
+      "y": 94.234375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 375,
+      "h": 812,
+      "mode": "fit",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      375,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 5.450625,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 131.21875,
+      "w": 323,
+      "x": 26.166667938232425,
+      "y": 362.21875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      375,
+      375
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.3125,
+      "w": 359,
+      "x": 8.166666984558105,
+      "y": 151.84375
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  },
+  {
+    "requested": {
+      "w": 768,
+      "h": 1024,
+      "mode": "fit",
+      "th": "dark",
+      "id": "translation"
+    },
+    "client": [
+      768,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 12.0825,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 290.875,
+      "w": 716,
+      "x": 26,
+      "y": 351.2708435058594
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      768,
+      768
+    ],
+    "fontStatus": "loaded",
+    "id": "translation",
+    "mode": "fit",
+    "ready": "true",
+    "slide": {
+      "h": 564.9583740234375,
+      "w": 752,
+      "x": 8,
+      "y": 257.5208435058594
+    },
+    "svgWithinSlide": true,
+    "titleWithinSlide": true
+  }
+]

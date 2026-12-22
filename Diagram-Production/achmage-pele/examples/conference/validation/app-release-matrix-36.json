@@ -1,0 +1,1298 @@
+[
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.46875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 116.1875,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 290.9895935058594
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 41,
+      "min": 4.801303486105777
+    },
+    "id": "methods",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.598541846642127,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 101.69792175292967,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 71,
+      "min": 4.801303486105777
+    },
+    "id": "outcomes",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.290769230769231,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 58,
+      "min": 4.801303486105777
+    },
+    "id": "heterogeneity",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.290769230769231,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 54,
+      "min": 4.801303486105777
+    },
+    "id": "robustness",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.290769230769231,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 74,
+      "min": 4.801303486105777
+    },
+    "id": "specifications",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.863076923076923,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 36,
+      "min": 4.801303486105777
+    },
+    "id": "translation",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.298478346604568,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 267.76043701171875,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 325.6145935058594
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 41,
+      "min": 4.801303486105777
+    },
+    "id": "methods",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.537276000976563,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 71,
+      "min": 4.801303486105777
+    },
+    "id": "outcomes",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.537276000976563,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 58,
+      "min": 4.801303486105777
+    },
+    "id": "heterogeneity",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.02419907789964,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 226.77084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 54,
+      "min": 4.801303486105777
+    },
+    "id": "robustness",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.537276000976563,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 74,
+      "min": 4.801303486105777
+    },
+    "id": "specifications",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.022019653320314,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 36,
+      "min": 4.801303486105777
+    },
+    "id": "translation",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 14.860978346604568,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 386.3854370117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 341.8333435058594
+    },
+    "texts": 25,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 41,
+      "min": 4.801303486105777
+    },
+    "id": "methods",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.606859694260818,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 53,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 71,
+      "min": 4.801303486105777
+    },
+    "id": "outcomes",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.606859694260818,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 40,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 58,
+      "min": 4.801303486105777
+    },
+    "id": "heterogeneity",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.00089815579928,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 367.4166870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 36,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 54,
+      "min": 4.801303486105777
+    },
+    "id": "robustness",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.606859694260818,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 56,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 74,
+      "min": 4.801303486105777
+    },
+    "id": "specifications",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.973270075871396,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 18,
+    "theme": "light",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 36,
+      "min": 4.801303486105777
+    },
+    "id": "translation",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 4.46875,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 116.1875,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 290.9895935058594
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 41,
+      "min": 5.336630601687679
+    },
+    "id": "methods",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.598541846642127,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 101.69792175292967,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 71,
+      "min": 5.841445650356761
+    },
+    "id": "outcomes",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.290769230769231,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 58,
+      "min": 4.963409669415544
+    },
+    "id": "heterogeneity",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.290769230769231,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 54,
+      "min": 5.6928477714001975
+    },
+    "id": "robustness",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.290769230769231,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 74,
+      "min": 5.841445650356761
+    },
+    "id": "specifications",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      360,
+      812
+    ],
+    "collisions": [],
+    "minPlotPx": 3.863076923076923,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 93,
+      "w": 304.66668701171875,
+      "x": 27.666667938232425,
+      "y": 305.47918701171875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      375,
+      812
+    ],
+    "width": [
+      360,
+      360
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 36,
+      "min": 5.336630601687679
+    },
+    "id": "translation",
+    "requested": [
+      375,
+      812
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.298478346604568,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 267.76043701171875,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 326.1770935058594
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 41,
+      "min": 5.336630601687679
+    },
+    "id": "methods",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.537276000976563,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 71,
+      "min": 5.841445650356761
+    },
+    "id": "outcomes",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.537276000976563,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 352.79168701171875
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 58,
+      "min": 4.963409669415544
+    },
+    "id": "heterogeneity",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.02419907789964,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 226.77084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 54,
+      "min": 5.6928477714001975
+    },
+    "id": "robustness",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 8.537276000976563,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 74,
+      "min": 5.841445650356761
+    },
+    "id": "specifications",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      753,
+      1024
+    ],
+    "collisions": [],
+    "minPlotPx": 10.022019653320314,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 241.27084350585935,
+      "w": 659.125,
+      "x": 46.77083587646485,
+      "y": 353.35418701171875
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      768,
+      1024
+    ],
+    "width": [
+      753,
+      753
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 36,
+      "min": 5.336630601687679
+    },
+    "id": "translation",
+    "requested": [
+      768,
+      1024
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 14.860978346604568,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 386.3854370117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 341.2708435058594
+    },
+    "texts": 25,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 41,
+      "min": 5.336630601687679
+    },
+    "id": "methods",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.606859694260818,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 53,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 71,
+      "min": 5.841445650356761
+    },
+    "id": "outcomes",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.606859694260818,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 40,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 58,
+      "min": 4.963409669415544
+    },
+    "id": "heterogeneity",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.00089815579928,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 367.4166870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 36,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 54,
+      "min": 5.6928477714001975
+    },
+    "id": "robustness",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 13.606859694260818,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 56,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 74,
+      "min": 5.841445650356761
+    },
+    "id": "specifications",
+    "requested": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "client": [
+      1425,
+      1000
+    ],
+    "collisions": [],
+    "minPlotPx": 15.973270075871396,
+    "outside": [],
+    "plotDisplay": "block",
+    "svg": {
+      "h": 384.5416870117187,
+      "w": 951.1041870117188,
+      "x": 54.78125,
+      "y": 360.4479370117187
+    },
+    "texts": 18,
+    "theme": "dark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "width": [
+      1425,
+      1425
+    ],
+    "contrast": {
+      "fails": [],
+      "measured": 36,
+      "min": 5.336630601687679
+    },
+    "id": "translation",
+    "requested": [
+      1440,
+      1000
+    ]
+  }
+]

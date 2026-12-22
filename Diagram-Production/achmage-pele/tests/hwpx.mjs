@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {mermaidBlocks,prepareKordoc} from '../runtime/hwpx.mjs';
+const simple='```mermaid\nflowchart TB\n A-->B\n```\n';
+assert.equal(mermaidBlocks(simple).length,1);
+assert.equal(mermaidBlocks('````markdown\n'+simple+'````\n').length,0);
+assert.equal(mermaidBlocks(simple+simple).length,2);
+assert.equal(mermaidBlocks(simple.replaceAll('```','~~~')).length,1);
+assert.throws(()=>mermaidBlocks('```mermaid\nA-->B'),/닫히지/);
+assert.equal((await prepareKordoc({mode:'edit',markdown:simple})).markdown,simple);
+assert.equal((await prepareKordoc({mode:'compose',pele:false,markdown:simple})).markdown,simple);
+console.log('7 HWPX fence and routing contracts passed');

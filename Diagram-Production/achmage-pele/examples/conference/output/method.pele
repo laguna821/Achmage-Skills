@@ -1,0 +1,9 @@
+flowchart LR
+ A[Chat logs] --> B[Agent-month]
+ B --> C[Staggered AI access]
+ C --> D[Within-worker estimate]
+ D --> E[Five outcomes]
+ E --> F[Heterogeneity]
+ E --> G[Robustness]
+ F --> H[Bounded interpretation]
+ G --> H

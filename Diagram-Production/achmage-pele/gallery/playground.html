@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Pele 편집과 데이터 연결</title><link rel="stylesheet" href="../assets/brand.css"><style>body{font-family:'Achmage SameTone';max-width:1000px;margin:32px auto;padding:0 20px}textarea{width:100%;height:130px;font:inherit}button{font:inherit;padding:8px;margin:6px}#host{max-width:100%;border:1px solid #aaa;padding:16px}#table{overflow:auto}a{color:#007f86}</style><a href="index.html">← 갤러리</a><h1>원본을 고치고, 결과를 확인하기</h1><p>이 편집 실험은 localhost에서 실행합니다. 원자료 값과 설명의 연결은 키로 보존됩니다.</p><textarea id="source" aria-label="Mermaid 원본">flowchart TB
+A[질문] --> B[근거]
+B --> C[판단]
+%% @key: C</textarea><button id="update">반영</button><button id="error">오류 입력</button><button id="recover">복구</button><button id="theme">테마</button><button id="font">서체</button><button id="hide">숨김 / 표시</button><div id="host"></div><h2>값을 선택해 설명 읽기</h2><div id="stats"></div><script type="module">
+import {mountDiagram} from '../runtime/browser.mjs';
+window.peleModule=await import('../runtime/browser.mjs');
+const source=document.getElementById('source'),host=document.getElementById('host');
+window.controller=await mountDiagram(host,source.value,{width:680});
+let dark=false,otherFont=false;
+document.getElementById('update').onclick=()=>controller.update(source.value);
+document.getElementById('error').onclick=()=>controller.update('not a diagram');
+document.getElementById('recover').onclick=()=>controller.update(source.value);
+document.getElementById('theme').onclick=()=>{dark=!dark;controller.setTheme(dark?'dark':'light');};
+document.getElementById('font').onclick=()=>{otherFont=!otherFont;controller.setFont(otherFont?'pretendard':'sametone');};
+document.getElementById('hide').onclick=()=>{host.hidden=!host.hidden;if(!host.hidden)controller.refresh();};
+window.statInput={kind:'xy',title:'분기별 접수량',description:'가상 자료. 접수량이 증가했으며 인과는 확인하지 않았다.',unit:'건',labels:['1분기','2분기','3분기','4분기'],series:[{type:'bar',values:[12,24,20,32],items:[12,24,20,32].map((v,i)=>({key:'quarter-'+i,label:(i+1)+'분기',value:v,unit:'건',detail:['신규 시작','참여 확대','방학','마감'][i],evidence:'가상 검증 자료',period:(i+1)+'분기'}))}]};
+window.stats=await mountDiagram(document.getElementById('stats'),statInput,{width:680});
+window.ready=true;
+</script></html>

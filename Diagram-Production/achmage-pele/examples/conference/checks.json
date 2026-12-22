@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "name": "unique IDs and substantive evidence",
+      "pass": true
+    },
+    {
+      "name": "RR coefficient and SE converted together",
+      "pass": true
+    },
+    {
+      "name": "reported CI and .296 vs .301 distinguished",
+      "pass": true
+    },
+    {
+      "name": "quality ambiguity, model N, pilot limitation retained",
+      "pass": true
+    },
+    {
+      "name": "all 20 matrix and all heterogeneity/robustness IDs bound",
+      "pass": true
+    }
+  ],
+  "sourceSha256": "7b4c64e76334fda58108b936b3b93f031ad2ef650bffe2dd3ec8c26a1a4ce498",
+  "notReviewed": [
+    "pointer/keyboard activation E2E (CUA minimal-page activation no-op)",
+    "actual audience comprehension",
+    "physical mobile",
+    "PDF"
+  ]
+}

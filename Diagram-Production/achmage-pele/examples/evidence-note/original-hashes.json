@@ -1,0 +1,74 @@
+[
+  {
+    "file": "build.mjs",
+    "sha256": "c34abe48511ee63f3f39eb9e5a4330ddc2d3437f374ef42cdae041bb09436819"
+  },
+  {
+    "file": "validate.py",
+    "sha256": "9e09115b07c322203dca9e42d991123c3a1b2d6c4bbc825e2422b51eeba45945"
+  },
+  {
+    "file": "evidence.json",
+    "sha256": "43a5f2e2178b46e6a41a49604f0caea88585278aaebe288394c5663289b676b3"
+  },
+  {
+    "file": "claim-wide.pele",
+    "sha256": "a99f6c40bd1ea0cb6c7a456e94f679e52d5fc205524611f27c4fc2c7a3c609d1"
+  },
+  {
+    "file": "claim-narrow.pele",
+    "sha256": "e1c0ee687d4d5db8f930aee94ed330b32aa16c0534a3c129e2bd5e0304cd465b"
+  },
+  {
+    "file": "rationale-validation.md",
+    "sha256": "022727a8db57a99f48a775035dad08aca248bf85d3d8d67610bebce2b4b1f197"
+  },
+  {
+    "file": "assets/evidence-explorer.css",
+    "sha256": "5673494d2f733ef179cadc044a8b941446d4b0de5dcb0943b5ad76927886ded4"
+  },
+  {
+    "file": "assets/evidence-explorer.js",
+    "sha256": "432ad943aad5865c1165800a21dcf2d8db37cce3fa1312840ebe63e76f406841"
+  },
+  {
+    "file": "index.html",
+    "sha256": "b127d1e66702673411623cf79b6c0d658471f654f19239c4c6cdb981becb355b"
+  },
+  {
+    "file": "sidebar.html",
+    "sha256": "525e6ee3f1769afdacfa816f3bd4b2af3727c2a46721e30e711dd92399819c83"
+  },
+  {
+    "file": "embed-host.html",
+    "sha256": "0ef85e9a523b0ab4484fdb6536644530cc38258628c1030553d596b2c59cfbf5"
+  },
+  {
+    "file": "note.md",
+    "sha256": "557d293bb7699b7d8219cc75d79f3e9cdb9fd1e3d7ba62d34619293d27e058e4"
+  },
+  {
+    "file": "manifest.json",
+    "sha256": "9f22861a471bf94c306f3675ba2d118d29cec2228a83a1b3819beefb4b81d2df"
+  },
+  {
+    "file": "metrics.json",
+    "sha256": "1fe0d41d7a4488a7da5d88e69c83ce8f8b9c2c5643557715e421dea47fdc2a74"
+  },
+  {
+    "file": "svg/claim-wide.svg",
+    "sha256": "30a7eaf2a400f633697b8e5cba837f6c7101214df3a139eb7be5d640d2bb2c92"
+  },
+  {
+    "file": "svg/claim-narrow.svg",
+    "sha256": "53ed2882f24ac8cb9198f8f52c9109c349cad304b964bc6123beab5704739d02"
+  },
+  {
+    "file": "validation/static-checks.json",
+    "sha256": "6aad7a7cfe72856e87bb9a8f61706db471e3c4f885b1f3ce391bd8bb6947b483"
+  },
+  {
+    "file": "validation/experiment-log.md",
+    "sha256": "d20fcbda6d21f4be582491e06e0e4284b5c14ac368c16740f547bd35de9464ca"
+  }
+]

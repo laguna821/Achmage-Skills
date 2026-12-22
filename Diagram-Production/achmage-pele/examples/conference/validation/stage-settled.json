@@ -1,0 +1,74 @@
+[
+  {
+    "id": "methods",
+    "th": "light",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "outcomes",
+    "th": "light",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "heterogeneity",
+    "th": "light",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "robustness",
+    "th": "light",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "specifications",
+    "th": "light",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "translation",
+    "th": "light",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "methods",
+    "th": "dark",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "outcomes",
+    "th": "dark",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "heterogeneity",
+    "th": "dark",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "robustness",
+    "th": "dark",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "specifications",
+    "th": "dark",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  },
+  {
+    "id": "translation",
+    "th": "dark",
+    "minChildOpacity": 1,
+    "opacity": "1"
+  }
+]

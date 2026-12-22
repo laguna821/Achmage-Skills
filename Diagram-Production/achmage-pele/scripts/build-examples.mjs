@@ -1,0 +1,69 @@
+import fs from 'node:fs';import path from 'node:path';import {pathToFileURL,fileURLToPath} from 'node:url';import crypto from 'node:crypto';
+import {bindById,bindXY,escape} from './bind-svg.mjs';
+import {measure} from './measure.mjs';
+import {completionRate} from '../assets/data.mjs';
+const here=path.dirname(fileURLToPath(import.meta.url)),pkg=path.resolve(here,'..');
+const arg=n=>{const i=process.argv.indexOf(n);return i<0?null:process.argv[i+1];};
+const modulePath=arg('--pele-module'),out=path.resolve(arg('--out')||path.join(pkg,'example-output'));
+if(!modulePath)throw new Error('사용법: node scripts/build-examples.mjs --pele-module /.../pele/dist/pele.js --out /.../output');
+const pele=await import(pathToFileURL(path.resolve(modulePath))),dist=path.dirname(modulePath),packageInfo=JSON.parse(fs.readFileSync(path.resolve(dist,'../package.json')));
+if(packageInfo.version!=='1.6.0')throw new Error('예제 검증 버전은 Pele1.6.0. 다른 버전은 어댑터 재검증 필요');
+fs.mkdirSync(out,{recursive:true});fs.mkdirSync(path.join(out,'assets'),{recursive:true});fs.mkdirSync(path.join(out,'svg'),{recursive:true});
+fs.copyFileSync(path.join(pkg,'assets/theme.css'),path.join(out,'assets/theme.css'));
+for(const f of ['explorer','live'])fs.writeFileSync(path.join(out,'assets',f+'.js'),fs.readFileSync(path.join(pkg,'assets',f+'.mjs'),'utf8').replace('export function','function'));
+fs.copyFileSync(path.join(dist,'pele.global.js'),path.join(out,'assets/pele.global.js'));
+const item=(key,label,detail,rest={})=>({key,label,detail,evidence:'가상 자료 · Achmage Pele0.4 실행 예제',...rest});
+const render=(src,id,opts={})=>pele.render(src,{fontFamily:'Pretendard',fontSize:18,maxWidth:960,idPrefix:id+'-',autoDirection:false,links:false,images:false,...opts}).svg;
+const json=o=>JSON.stringify(o).replaceAll('<','\\u003c');
+const table=items=>'<div class="table-scroll"><table><caption>원자료와 설명 · JavaScript 없이도 열람 가능</caption><thead><tr><th>항목</th><th>값·단위</th><th>설명·근거</th></tr></thead><tbody>'+items.map(i=>'<tr><th>'+escape(i.label)+'</th><td>'+escape((i.value??'')+' '+(i.unit||''))+'</td><td>'+escape(i.detail+' · '+i.evidence)+'</td></tr>').join('')+'</tbody></table></div>';
+const toolbar='<div class="toolbar"><button data-theme>테마 전환</button><button data-zoom-in>확대</button><button data-zoom-out>축소</button><button data-fit>전체 개요</button><button data-clear>초기화</button><label><input type="checkbox" data-popup> 팝업으로 읽기</label></div><p class="state-key">청록 실선: 선택 · 파랑 점선: 관련 · 외곽 점선: 키보드 초점</p>';
+const cards=charts=>charts.map(c=>'<article class="chart-card"><h3>'+escape(c.title)+'</h3><div class="diagram-scroll" tabindex="0" aria-label="도식 확대·이동 영역">'+c.svg+'</div></article>').join('');
+const ending='<dialog aria-labelledby="modal-title"><button data-close>닫기</button><h2 id="modal-title">선택 항목 상세</h2><div data-modal-body></div></dialog>';
+const manifest=[];
+function staticSVG(svg,id,title){return svg.replace(/ role="button"| tabindex="0"| aria-pressed="[^"]*"/g,'').replace(/role="[^"]*"/,'role="img"').replace(/<svg\b([^>]*)>/,'<svg$1 aria-labelledby="'+id+'-title '+id+'-desc"><title id="'+id+'-title">'+escape(title)+'</title><desc id="'+id+'-desc">정적 도식입니다. 상세 설명은 동봉한 원자료와 문서에서 읽을 수 있습니다.</desc>');}
+function page(id,title,message,charts,items,source,notes='',extra=''){
+ for(let k=0;k<charts.length;k++)fs.writeFileSync(path.join(out,'svg',id+'-'+k+'.svg'),staticSVG(charts[k].svg,id+'-'+k,charts[k].title));
+ const html='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+'</title><link rel="stylesheet" href="assets/theme.css"><body class="pele-example"><main class="frame" data-explorer><a href="index.html">← 0.4 실행 예제</a><p class="kicker">ACHMAGE / PELE DESIGN RECIPES</p><h1>'+escape(title)+'</h1><p class="lede">'+escape(message)+'</p>'+toolbar+'<div class="workbench"><section class="charts">'+cards(charts)+'</section><aside data-detail aria-live="polite"></aside></div><div class="toolbar"><button data-open>상세 팝업</button><button data-pin>선택 항목 고정</button></div><p data-status role="status"></p><div data-pins hidden></div><details><summary>정확한 항목 선택</summary><div data-items></div></details>'+table(items)+'<p>'+escape(notes)+'</p><details><summary>도식 원문</summary><pre style="white-space:pre-wrap">'+escape(source)+'</pre></details>'+extra+ending+'</main><script src="assets/explorer.js"></script><script>attachExplorer(document.querySelector("[data-explorer]"),{items:'+json(items)+'});</script></body></html>';
+ fs.writeFileSync(path.join(out,id+'.html'),html);fs.writeFileSync(path.join(out,id+'.json'),JSON.stringify({id,title,items,source},null,2));manifest.push({id,title,charts:charts.length,targets:items.length,file:id+'.html'});
+}
+const nodes=[['q','질문','관찰된 차이를 믿을 수 있는가'],['plan','사전 계획','분석 전에 비교 기준을 확정한다'],['sample','표본','12개 기관의 관찰 자료'],['data','관찰 자료','기관 간 차이가 남아 있다'],['source','원문 근거','직접 확인한 문헌 6개'],['rep','재현','동일 조건에서 2회 시험'],['counter','반례','일반 경향과 반대인 3개 사례'],['bias','편향','편의표집의 한계를 표시한다'],['unknown','미확인','독립 표본 결과는 아직 없다'],['judge','조건부 채택','독립 표본 검증을 조건으로 판단한다'],['hold','보류','근거 부족은 확정 결론으로 바꾸지 않는다'],['retry','재검토','독립 표본이 추가될 때 재검토한다']];
+const graph='flowchart LR\n subgraph Q[질문과 설계]\n direction TB\n q[질문] --> plan[사전 계획]\n end\n subgraph E[서로 다른 근거]\n direction TB\n sample[표본] --> data[관찰 자료]\n source[원문 근거]\n rep[재현]\n end\n subgraph C[반례와 한계]\n direction TB\n counter[반례] --> bias[편향]\n unknown[미확인]\n end\n subgraph D[판단과 재검토]\n direction TB\n judge[조건부 채택] --> retry[재검토]\n hold[보류]\n end\n plan --> sample\n data --> judge\n source --> judge\n rep --> judge\n bias -.-> judge\n unknown -.-> hold\n retry -.-> rep';
+let items=nodes.map(([key,label,detail])=>item(key,label,detail,{emphasis:['q','plan','sample','data','judge','retry'].includes(key)?'primary':'secondary'})),svg=render(graph,'single');
+svg=bindById(svg,items.map(i=>({className:'pele-node',id:i.key,item:i})));
+page('single','결론보다, 조건을 먼저 읽는 지도','한 장의 도식에서 근거·반례·재검토 조건을 나눠 읽습니다.',[{title:'질문 → 서로 다른 근거 → 조건부 판단',svg}],items,graph,'Pele는 배치를 생성합니다. 설명·선택·확대는 공유 호스트 코드입니다. 전체 개요 뒤 확대해서 세부를 읽으세요.');
+
+const narrowSource='flowchart LR\n A[검토 의뢰와 자료 접수] --> B{근거 유형 분류}\n B --> C[정량 자료의 분모 확인]\n B --> D[정성 자료의 맥락 확인]\n C --> E{판단 조건 충족}\n D --> E\n E -->|충족| F[설명과 근거를 함께 발행]\n E -->|미충족| G[보류 사유와 재검토 조건 기록]';
+const model=pele.parse(narrowSource),narrow=pele.render(model,{maxWidth:320,fontFamily:'Pretendard',fontSize:18,idPrefix:'narrow-',links:false,images:false}).svg;
+fs.writeFileSync(path.join(out,'svg/narrow.svg'),staticSVG(narrow,'narrow','좁은 패널의 검토 흐름'));
+fs.writeFileSync(path.join(out,'narrow.html'),'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>좁은 패널과 현장 편집</title><link rel="stylesheet" href="assets/theme.css"><body class="pele-example"><main class="frame" data-live-root><a href="index.html">← 실행 예제</a><h1>320px에서도 흐름을 잃지 않게</h1><p class="lede">현재 입력의 성공과 이전 정상 그림을 구별합니다.</p><div class="toolbar"><button data-theme>테마 전환</button><button data-toggle>패널 숨김·표시</button><button data-bad>오류 입력</button><button data-recover>정상 복원</button></div><div class="narrow-panel"><div data-live>'+narrow+'</div></div><p data-live-status role="status">정적 초기 그림 · 편집 동작은 JavaScript 필요</p><label>현장 편집 원문<textarea></textarea></label><button data-update>입력 적용</button><noscript><pre>'+escape(narrowSource)+'</pre></noscript><p>폰트 변경 뒤 refresh, 종료 뒤 destroy는 호스트 생명주기 책임입니다. 실기기 핀치는 별도 확인이 필요합니다.</p></main><script src="assets/pele.global.js"></script><script src="assets/live.js"></script><script>attachLive(document.querySelector("[data-live-root]"),{mount:pele.mount,source:'+json(narrowSource)+'});</script></body></html>');
+manifest.push({id:'narrow',title:'폭 대응·편집·오류 복원',charts:1,targets:0,file:'narrow.html',runtime:'Pele full pinned1.6.0'});
+
+const points=[{id:'a',label:'가람',values:[24,38,52,68],done:[20,30,40,49]},{id:'b',label:'나래',values:[24,40,55,72],done:[18,29,38,51]}];
+const q=['1분기','2분기','3분기','4분기'];items=[];const charts=[],sources=[];
+for(const p of points){const bars=q.map((label,j)=>item(p.id+'-received-'+j,p.label+' '+label+' 접수','같은 접수 코호트의 분모입니다.',{value:p.values[j],unit:'건',period:label,group:p.id}));const rates=q.map((label,j)=>item(p.id+'-rate-'+j,p.label+' '+label+' 완료율','완료 '+p.done[j]+' / 접수 '+p.values[j]+' ×100. 처리량이 늘어도 비율 개선을 단정하지 않습니다.',{value:completionRate(p.done[j],p.values[j]),unit:'%',denominator:'접수 '+p.values[j]+'건',period:label,group:p.id}));items.push(...bars,...rates);
+ const src='xychart-beta\n x-axis ["1분기","2분기","3분기","4분기"]\n y-axis "건" 0 --> 80\n bar ['+p.values.join(',')+']';
+ const rateSrc='xychart-beta\n x-axis ["1분기","2분기","3분기","4분기"]\n y-axis "%" 0 --> 100\n line ['+rates.map(i=>i.value).join(',')+']';
+ charts.push({title:p.label+' 접수 · 건',svg:bindXY(render(src,p.id+'-bar'),[{type:'bar',values:p.values,items:bars}])},{title:p.label+' 완료율 · %',svg:bindXY(render(rateSrc,p.id+'-rate'),[{type:'line',values:rates.map(i=>i.value),items:rates}])});sources.push(src,rateSrc);
+}
+const roles=[item('a-role','가람 프로젝트','정확히 같은 프로젝트 ID를 여러 그림에서 강조합니다.',{group:'a'}),item('b-role','나래 프로젝트','연결 강조는 인과나 성과 순위의 증거가 아닙니다.',{group:'b'})];items.push(...roles);
+const roleSource='flowchart LR\n a[가람] --> review[공동 검토]\n b[나래] --> review';
+charts.push({title:'프로젝트와 공동 검토',svg:bindById(render(roleSource,'roles'),roles.map((i,j)=>({className:'pele-node',id:j?'b':'a',item:i})))});sources.push(roleSource);
+page('linked','처리량과 품질은 다른 질문입니다','막대는 분모, 선은 완료율입니다. 같은 프로젝트를 연결하되 두 척도를 섞지 않습니다.',charts,items,sources.join('\n\n'),'선택 키는 프로젝트+계열+분기입니다. 값이 같아도 서로 다른 관측입니다. 완료율은 실제 입력 배열로 계산합니다.');
+
+const detailSource='flowchart TB\n request[의뢰] --> check{분모 확인}\n check -->|확인| publish[설명과 함께 공개]\n check -->|불명| hold[보류]';
+items=[item('request','의뢰','분석할 질문과 자료를 받습니다.'),item('check','분모 확인','비율의 분모가 같아야 비교가 가능합니다.'),item('publish','공개','가정과 출처를 함께 표시합니다.'),item('hold','보류','빈 정보를 숫자0으로 바꾸지 않습니다.')];
+page('detail','노드 하나가 설명의 입구가 됩니다','같은 컨트롤러를 관계도·차트·직접 작성한 SVG에 사용할 수 있습니다.',[{title:'판단 조건과 출처',svg:bindById(render(detailSource,'detail'),items.map(i=>({className:'pele-node',id:i.key,item:i})))}],items,detailSource,'팝업·키보드·초점 복귀는 호스트 코드가 제공합니다.');
+const themeSrc='flowchart LR\n A[같은 SVG] --> B[색만 전환]\n B --> C[의미와 배치 보존]';
+items=[item('A','같은 SVG','CSS 테마 변경에서 도식 객체를 다시 만들지 않습니다.'),item('B','색만 전환','고정색 classDef가 있다면 별도로 검토해야 합니다.'),item('C','의미와 배치 보존','폰트 변경에는 재측정이 필요합니다.')];
+page('theme','색은 바꾸고, 그림은 유지합니다','CSS 변수로 배경·글자·계열·상호작용 상태를 함께 바꿉니다.',[{title:'테마와 역할',svg:bindById(render(themeSrc,'theme'),items.map(i=>({className:'pele-node',id:i.key,item:i})))}],items,themeSrc,'렌더 횟수와 SVG identity는 브라우저 검사로 확인합니다. 오류 복원·숨김 복귀는 좁은 패널 예제에 있습니다.');
+
+const md='# 주장과 근거\n\n주장: 처리량 증가를 품질 향상으로 단정할 수 없다.\n\n- 직접 관찰: 가상 접수/완료 자료\n- 추론: 분모와 작업 난이도의 영향을 더 확인해야 함\n- 재검토: 동일 난이도 비교 자료가 생겼을 때\n\n![근거 지도](svg/notes-0.svg)\n\n> SVG는 정적 출력. Obsidian의 실제 링크 라우팅은 이 파일로 검증하지 않았다.\n';
+items=[item('claim','주장','처리량과 품질을 구별한다.'),item('obs','관찰','직접 기록한 자료이며 인과를 증명하지 않는다.'),item('infer','추론','분모·난이도 통제 필요성에 대한 해석.'),item('retry','재검토','같은 난이도의 새 자료가 있을 때 다시 검토한다.')];
+const noteSource='flowchart TB\n obs[관찰] --> claim[주장]\n infer[추론] -.-> claim\n claim --> retry[재검토]';
+page('notes','문서 안에서도, 근거의 종류를 보존합니다','관찰과 추론의 선 모양을 달리하고 근거의 설명을 함께 전달합니다.',[{title:'주장·관찰·추론',svg:bindById(render(noteSource,'notes'),items.map(i=>({className:'pele-node',id:i.key,item:i})))}],items,noteSource,'이 예제는 Markdown+사전 생성SVG 전달입니다. 실제 Obsidian 플러그인·내부 노트 연결은 미검증.','<a href="notes.md" download>Markdown 원고 다운로드</a>');
+fs.writeFileSync(path.join(out,'notes.md'),md);
+fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({version:'0.4.0',pele:packageInfo.version,moduleSha256:crypto.createHash('sha256').update(fs.readFileSync(modulePath)).digest('hex'),examples:manifest},null,2));
+fs.writeFileSync(path.join(out,'index.html'),'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Achmage Pele0.4 실행 예제</title><link rel="stylesheet" href="assets/theme.css"><body class="pele-example"><main class="frame"><a href="../interaction-atlas/comparison.html">← 기존18종 비교</a><p class="kicker">ACHMAGE / SKILL0.4</p><h1>설계에서, 작동하는 그림까지.</h1><p class="lede">요구에 맞는 예제를 고르고 새 데이터로 바꿔 쓰는 여섯 가지 경로입니다.</p>'+manifest.map((m,i)=>'<article class="chart-card" style="margin:20px 0"><h2><a href="'+m.file+'">'+(i+1)+'. '+escape(m.title)+'</a></h2><p>'+m.charts+'개 그림 · '+m.targets+'개 선택 대상'+(m.runtime?' · 편집용 런타임 사용':' · 사전 생성 SVG')+'</p></article>').join('')+'<p><a href="evaluation.html">새 입력 비교와 검증 결과</a> · <a href="skill.zip" download>0.4 스킬 패키지</a></p><p>모든 예제 자료는 가상입니다. 활성 OS 등록 및 기존 Presentation 엔진 교체와 별개인 검토본입니다.</p></main></body></html>');
+const metrics=measure([{file:path.join(out,'assets/pele.global.js'),role:'runtime-renderer-only-live'},{file:path.join(out,'assets/live.js'),role:'live-host-code'},{file:path.join(out,'assets/explorer.js'),role:'shared-interaction'},{file:path.join(out,'assets/theme.css'),role:'shared-visual-style'},...manifest.map(m=>({file:path.join(out,m.file),role:'html-includes-svg-data-shell'}))]);
+const parts=manifest.filter(m=>m.id!=='narrow').map(m=>{const d=JSON.parse(fs.readFileSync(path.join(out,m.id+'.json')));return{id:m.id,sourceRaw:Buffer.byteLength(d.source),explanationDataRaw:Buffer.byteLength(JSON.stringify(d.items)),standaloneSvgRaw:Array.from({length:m.charts},(_,k)=>fs.statSync(path.join(out,'svg',m.id+'-'+k+'.svg')).size).reduce((a,b)=>a+b,0)};});
+fs.writeFileSync(path.join(out,'metrics.json'),JSON.stringify({files:metrics,parts,note:'HTML은 SVG/설명/셸 포함. parts는 구성 확인용이며 HTML과 중복 합산하지 않음. standaloneSvgRaw는 title/desc를 포함한 다운로드SVG라 인라인SVG와 바이트가 다를 수 있음. 정적 예제는 Pele 런타임 로드 없음. 렌더러는 live 예제만 별도 로드. 동일기능 비교 절감률 미산출.'},null,2));console.log(JSON.stringify({out,examples:manifest.length,svg:fs.readdirSync(path.join(out,'svg')).length}));

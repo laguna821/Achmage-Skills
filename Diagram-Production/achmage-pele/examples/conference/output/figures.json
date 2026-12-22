@@ -1,0 +1,56 @@
+[
+  {
+    "id": "methods",
+    "tab": "01  Study design",
+    "eyebrow": "METHODS",
+    "title": "A staggered rollout identifies gains within workers",
+    "ko": "단계적 도입에서 같은 상담원의 변화와 비교집단을 함께 읽는다",
+    "source": "Table I · Section IV.A–C · Equation (1)",
+    "note": "Observational staggered adoption; not a randomized trial of all 5,172 agents."
+  },
+  {
+    "id": "outcomes",
+    "tab": "02  Main effects",
+    "eyebrow": "RESULTS",
+    "title": "Throughput rises; average quality effects remain uncertain",
+    "ko": "처리 효율은 개선되지만 품질 동등성을 입증한 것은 아니다",
+    "source": "Table II (3) · Table III (1–4)",
+    "note": "Every outcome has its own unit and axis. CI = β ± 1.96 × clustered SE; not an equivalence test."
+  },
+  {
+    "id": "heterogeneity",
+    "tab": "03  Who benefits",
+    "eyebrow": "DISTRIBUTION",
+    "title": "Larger point estimates concentrate among less experienced workers",
+    "ko": "평균 효과 뒤에는 초기 숙련도와 근속기간에 따른 차이가 있다",
+    "source": "Online Appendix Table A.VI (1–2)",
+    "note": "CI calculated from reported SE. Group differences are not newly tested; N refers to each full model."
+  },
+  {
+    "id": "robustness",
+    "tab": "04  Robustness",
+    "eyebrow": "INFERENCE",
+    "title": "The positive sign persists; the estimated magnitude varies",
+    "ko": "추정법별 방향은 같지만 효과 크기를 하나로 단정할 수 없다",
+    "source": "Online Appendix Tables A.V · A.III",
+    "note": "Left: reported CIs. Right: normal-approximation CIs from reported clustered SE. A.V TWFE = 0.296; Table II = 0.301."
+  },
+  {
+    "id": "specifications",
+    "tab": "05  Model matrix",
+    "eyebrow": "SENSITIVITY",
+    "title": "Model choice changes the size and precision of each outcome",
+    "ko": "모형·가중 대상·관측 수의 차이를 한눈에 비교한다",
+    "source": "Tables II–III · Online Appendix A.I · A.II · A.IV",
+    "note": "Color is scaled within each column in the improvement direction, never across units. Outline = CI includes zero."
+  },
+  {
+    "id": "translation",
+    "tab": "06  Evidence to action",
+    "eyebrow": "INTERPRETATION",
+    "title": "An adoption decision needs distribution and assumptions beside the mean",
+    "ko": "생산성 평균·효과 분배·식별 가정을 함께 제시한다",
+    "source": "Tables II–III · Online Appendix A.V–VI · Sections III–IV",
+    "note": "Interpretive synthesis: estimates identify effects in this setting, conditional on the identification assumptions."
+  }
+]

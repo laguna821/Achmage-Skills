@@ -1,0 +1,60 @@
+{
+  "nativeSyntaxBytes": 219,
+  "nativeSVGBytes": 4807,
+  "scientificSVGBytes": 69426,
+  "semanticDetailJSONBytes": 44404,
+  "sharedShellAndFont": "separately measured after packaging",
+  "nativeStatisticalCI": false,
+  "scientificPlotLayer": "authored SVG; not a Pele-native feature",
+  "effects": 41,
+  "figureCount": 6,
+  "sourceHash": "7b4c64e76334fda58108b936b3b93f031ad2ef650bffe2dd3ec8c26a1a4ce498",
+  "parts": {
+    "peleSource": {
+      "rawBytes": 410,
+      "gzipBytes": 348,
+      "files": 2
+    },
+    "peleSVG": {
+      "rawBytes": 7569,
+      "gzipBytes": 2265,
+      "files": 2
+    },
+    "scientificSVG": {
+      "rawBytes": 69426,
+      "gzipBytes": 10025,
+      "files": 6
+    },
+    "evidenceJSON": {
+      "rawBytes": 52922,
+      "gzipBytes": 7714,
+      "files": 1
+    },
+    "hostJS": {
+      "rawBytes": 6286,
+      "gzipBytes": 2438,
+      "files": 1
+    },
+    "hostCSS": {
+      "rawBytes": 8814,
+      "gzipBytes": 2671,
+      "files": 1
+    },
+    "font": {
+      "rawBytes": 2057688,
+      "gzipBytes": 2045523,
+      "files": 1
+    },
+    "analysisShell": {
+      "rawBytes": 6197,
+      "gzipBytes": 2937,
+      "files": 1
+    },
+    "cmDSOfflineHTML": {
+      "rawBytes": 11280567,
+      "gzipBytes": 8072106,
+      "files": 2
+    }
+  },
+  "note": "gzip is sum of individually compressed files. Visualization/evidence, shared host, fixed CMDS shell and font are separated; not an equivalent-function performance A/B."
+}

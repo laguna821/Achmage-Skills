@@ -1,0 +1,17 @@
+{
+  "name": "achmage-pele",
+  "version": "1.0.0-rc.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/contracts.mjs",
+    "gallery": "node scripts/build-gallery.mjs",
+    "project": "node scripts/project.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

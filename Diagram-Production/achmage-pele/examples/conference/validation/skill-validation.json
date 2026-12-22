@@ -1,0 +1,6 @@
+{
+  "validator": "skill-creator/quick_validate.py",
+  "isolatedDependency": "PyYAML6.0.3",
+  "pass": true,
+  "output": "Skill is valid!\n"
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0-rc.2",
+  "engine": "1.6.0",
+  "fonts": {
+    "sametone": {
+      "family": "Achmage SameTone",
+      "sha256": "5ddc1264367dc547619dbae3f16df530cb74209f8d43808e86268d8cf9406d16"
+    },
+    "pretendard": {
+      "family": "Pretendard",
+      "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+    }
+  },
+  "types": 33,
+  "widths": [
+    360,
+    768,
+    1440
+  ],
+  "offline": true,
+  "examples": "synthetic",
+  "quality": "review-required"
+}

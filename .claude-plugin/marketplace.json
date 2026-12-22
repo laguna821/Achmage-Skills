@@ -5,8 +5,8 @@
     "email": "laguna821@gmail.com"
   },
   "metadata": {
-    "description": "안창현 (Achmage) 의 Claude 스킬 모음 - image-embedded HTML 덱, 카드뉴스, 화이트보드 영상, corpus 기반 component consulting v3 + render-audit QA 등. Motion Art Director 모션그래픽 제작 포함. Achmage Field Guide 스타일의 포트폴리오·학습 사이트 제작 포함. Apple HIG 기준 앱·웹 제품 UI 기획·구현·검토(apple-hig-design) 포함. 내레이션 없는 화면 문장 영상 대본·가편집 시트(achmage-video-script) 포함. 영상 대본 초고의 받침 취재(achmage-story-research) 포함. 성경 단락을 연구해 설교 글과 한 장씩 넘기는 읽기 화면을 만드는 BNOC 성경 읽기(bnoc-passage-reader) 포함.",
-    "version": "1.11.0"
+    "description": "안창현 (Achmage) 의 Claude 스킬 모음 - image-embedded HTML 덱, 카드뉴스, 화이트보드 영상, corpus 기반 component consulting v3 + render-audit QA 등. Motion Art Director 모션그래픽 제작 포함. Achmage Field Guide 스타일의 포트폴리오·학습 사이트 제작 포함. Apple HIG 기준 앱·웹 제품 UI 기획·구현·검토(apple-hig-design) 포함. 내레이션 없는 화면 문장 영상 대본·가편집 시트(achmage-video-script) 포함. 영상 대본 초고의 받침 취재(achmage-story-research) 포함. 성경 단락을 연구해 설교 글과 한 장씩 넘기는 읽기 화면을 만드는 BNOC 성경 읽기(bnoc-passage-reader) 포함. Mermaid·통계 데이터를 웹·발표·보고서 도식으로 만드는 Achmage Pele(achmage-pele) 포함.",
+    "version": "1.12.0"
   },
   "plugins": [
     {
@@ -280,6 +280,27 @@
         "설교",
         "묵상",
         "BNOC"
+      ]
+    },
+    {
+      "name": "achmage-pele",
+      "source": "./Diagram-Production",
+      "version": "1.0.0-rc.2",
+      "description": "Turn Mermaid and XY data into Korean-friendly diagrams for web pages, slides and reports. Includes Pele 1.6.0, SameTone, 32 diagram types plus one diagnostic, an offline gallery and project updates. Requires Node.js 20+ and npm. Release candidate.",
+      "author": {
+        "name": "laguna821"
+      },
+      "homepage": "https://github.com/laguna821/Achmage-Skills/tree/main/Diagram-Production",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "skill",
+        "diagrams",
+        "mermaid",
+        "pele",
+        "svg",
+        "도식",
+        "시각화"
       ]
     }
   ]

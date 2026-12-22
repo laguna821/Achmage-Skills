@@ -1,0 +1,16 @@
+@font-face{font-family:'Achmage SameTone';src:url('./fonts/AchmageSameTone-1.000.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Pretendard;src:url('./fonts/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+.achmage-diagram{font-family:'Achmage SameTone',sans-serif;color:var(--pele-fg);background:var(--pele-bg)}
+.achmage-diagram button,.achmage-diagram code,.achmage-diagram pre{font:inherit}
+.diagram-scroll{overflow:auto;max-width:100%;overscroll-behavior:contain}
+.achmage-diagram .diagram-scroll>svg{display:block;max-width:none}
+.achmage-diagram table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}
+.achmage-diagram td,.achmage-diagram th{padding:10px;border-bottom:1px solid var(--pele-border);vertical-align:top}
+.achmage-diagram [data-key]{cursor:pointer}
+.achmage-diagram .is-selected>rect,.achmage-diagram .is-selected>circle{stroke:var(--pele-accent);stroke-width:3}
+.achmage-diagram .is-related>rect,.achmage-diagram .is-related>circle{stroke:var(--pele-accent);stroke-width:2;stroke-dasharray:5 3}
+.achmage-diagram [data-key]:focus-visible{outline:3px dashed var(--pele-accent);outline-offset:3px}
+.achmage-diagram [data-items]{display:flex;flex-wrap:wrap;gap:5px}
+.achmage-diagram [data-items] button{border:1px solid var(--pele-border);color:inherit;background:var(--pele-surface);padding:5px 9px;border-radius:4px}
+.render-status{font-size:14px;line-height:1.6}
+.achmage-diagram[data-state=error] .render-status{color:var(--pele-error);font-weight:650}

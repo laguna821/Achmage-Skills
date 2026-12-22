@@ -4,6 +4,12 @@
 
 ## 📦 수록 스킬
 
+### [Diagram-Production/achmage-pele](Diagram-Production) — Mermaid와 통계 데이터를 웹·발표·보고서용 도식으로 (1.0.0-rc.2)
+
+원고 하나로 웹용 HTML, 발표용 SVG, 보고서용 PNG를 만듭니다. 유형별 갤러리에서 흐름도·시퀀스·타임라인 등 32가지 도식의 원문과 사용 조건을 볼 수 있습니다. Pele 1.6.0 엔진과 SameTone·Pretendard 글꼴을 포함합니다. 도식 생성에는 Node.js 20 이상과 npm이 필요합니다.
+
+[설치와 첫 예제](Diagram-Production/README.md) · [도식 갤러리](https://laguna821.github.io/Achmage-Skills/Diagram-Production/achmage-pele/gallery/) · [검증 범위](Diagram-Production/VALIDATION.md)
+
 ### [Bible-Study/bnoc-passage-reader](Bible-Study): 성경 단락을 연구해 한 편의 설교 글과 한 장씩 넘기는 읽기 화면으로 (1.2.0)
 
 성경 장절이나 VerseDrop 노트를 받아 그 절이 속한 단락을 연구하고 한 편의 설교로 건넵니다. 처음 들은 사람들의 자리, 그리스어와 히브리어 낱말, 앞뒤 절과 함께 읽을 본문, 가톨릭·장로교·루터교·감리교가 함께 고백해 온 것을 거쳐, 웹에서 찾아 출처를 연 이야기와 물음과 권면으로 맺습니다. 화면 주소를 카카오톡에 붙이면 썸네일과 제목이 미리보기로 뜨는 나눔 세트가 함께 나옵니다. 검사기가 지어낸 장면, 지어낸 하나님의 말, 본문에 없는 조건을 막고, 쓴 사람이 아닌 검토자의 도장이 없으면 화면을 만들지 않습니다. Claude Code, Codex, Gemini CLI에서 파이썬 3.10 이상과 웹 검색으로 돕니다. 공개판에는 한국어 성경 본문과 설교 자료가 없어 본문은 공식 사이트에서 받아 옵니다.
@@ -98,6 +104,7 @@ npx skills add laguna821/Achmage-Skills
 ```text
 # 방법 B — 플러그인 마켓플레이스 (공식 배포 경로)
 /plugin marketplace add laguna821/Achmage-Skills
+/plugin install achmage-pele@achmage-skills
 /plugin install hallym-poster-system@achmage-skills
 /plugin install achmage-portfolio-site@achmage-skills
 /plugin install bnoc-passage-reader@achmage-skills

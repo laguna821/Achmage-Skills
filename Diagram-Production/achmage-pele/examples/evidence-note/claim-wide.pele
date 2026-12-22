@@ -1,0 +1,2 @@
+flowchart LR
+ participation[참여] ---|양의 연관 · 방향 미정| trust[신뢰]

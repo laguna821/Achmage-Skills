@@ -19,3 +19,6 @@
 
 # Preserve the exact Bible study skill and ZIP manifest bytes.
 /Bible-Study/** -text
+
+# Preserve the exact Pele source, font and gallery bytes listed in its manifest.
+/Diagram-Production/** -text

@@ -1,0 +1,13 @@
+{
+  "name": "achmage-pele",
+  "version": "1.0.0-rc.2",
+  "description": "Turn Mermaid and XY data into Korean-friendly diagrams for web pages, slides and reports. Includes Pele 1.6.0, SameTone, 32 diagram types plus one diagnostic, an offline gallery and project updates. Requires Node.js 20+ and npm. Release candidate.",
+  "author": {
+    "name": "laguna821"
+  },
+  "homepage": "https://github.com/laguna821/Achmage-Skills/tree/main/Diagram-Production",
+  "license": "MIT",
+  "skills": [
+    "./achmage-pele"
+  ]
+}

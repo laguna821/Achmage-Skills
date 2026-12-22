@@ -1,0 +1,62 @@
+@font-face{font-family:ExplorerPretendard;src:url(Pretendard400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:ExplorerPretendard;src:url(Pretendard700.woff2) format('woff2');font-weight:700;font-display:swap}
+.demo-page{color-scheme:light;margin:0;background:#f2f5f7;color:#15334e;font-family:ExplorerPretendard,'Malgun Gothic',sans-serif;font-size:17px;line-height:1.65}
+.note-shell{max-width:1040px;margin:0 auto;padding:40px 28px 80px}
+.note-shell>header{max-width:700px;margin-bottom:28px}
+.note-shell>header h1{font-size:30px;line-height:1.35;margin:8px 0 14px;letter-spacing:-.025em}
+.note-shell>header p{margin:8px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.05em;color:#426078}
+.note-tail{max-width:700px;margin-top:30px}
+.sidebar-host{max-width:360px;margin:0 auto;background:white}
+.evidence-explorer{--ex-ink:#15334e;--ex-muted:#486078;--ex-blue:#1258a2;--ex-teal:#00766f;--ex-line:#c8d5df;--ex-surface:#edf5f6;box-sizing:border-box;background:white;border:1px solid var(--ex-line);color:var(--ex-ink);font-family:ExplorerPretendard,'Malgun Gothic',sans-serif;container-type:inline-size;padding:24px;font-size:17px;line-height:1.65;overflow-wrap:anywhere}
+.evidence-explorer *{box-sizing:border-box}
+.evidence-explorer [hidden]{display:none!important}
+.evidence-explorer h2,.evidence-explorer h3,.evidence-explorer h4{line-height:1.4;letter-spacing:-.02em}
+.evidence-explorer h2{font-size:27px;margin:9px 0 12px;max-width:770px}
+.evidence-explorer h3{font-size:21px;margin:0 0 8px}
+.evidence-explorer h4{font-size:17px;margin:24px 0 6px}
+.evidence-explorer p{margin:8px 0 14px}
+.evidence-explorer a{color:var(--ex-blue);text-underline-offset:4px}
+.evidence-explorer a:hover{text-decoration-thickness:2px}
+.evidence-explorer :is(a,button,summary):focus-visible{outline:3px dashed var(--ex-blue);outline-offset:4px}
+.evidence-explorer .synthetic{display:inline-block;padding:3px 8px;border:1px solid #91b8b4;background:#edf7f6;color:#21534f;font-size:13px;font-weight:700}
+.evidence-explorer .lead{max-width:750px;color:var(--ex-muted)}
+.evidence-explorer figure{margin:16px 0 22px}
+.evidence-explorer .relation-graphic{display:block;max-width:100%;width:auto;height:auto;margin:0 auto}
+.evidence-explorer .relation-narrow{display:none;max-width:280px}
+.evidence-explorer figcaption{font-size:14px;color:var(--ex-muted);text-align:center;margin-top:6px}
+.evidence-explorer .study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.evidence-explorer .study{min-width:0;border-top:3px solid var(--ex-teal);padding:17px 0 0;scroll-margin-top:20px}
+.evidence-explorer .evidence-type{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--ex-muted);margin:0 0 6px}
+.evidence-explorer .metric{font-variant-numeric:tabular-nums;font-size:31px;font-weight:700;line-height:1.25;margin:10px 0 6px}
+.evidence-explorer .metric small{font-size:16px;font-weight:400}
+.evidence-explorer .ci{font-variant-numeric:tabular-nums;margin:0 0 4px}
+.evidence-explorer .method-link{display:inline-block;border:1px solid #8cabc7;border-radius:3px;padding:8px 11px;min-height:44px;text-decoration:none;margin:4px 0 8px;font-weight:700;background:#fff}
+.evidence-explorer .method-link:hover{background:#edf4fb}
+.evidence-explorer .interview{border-top:1px solid var(--ex-line);margin-top:24px;padding-top:20px}
+.evidence-explorer blockquote{margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid #718b9a}
+.evidence-explorer blockquote p{margin:0 0 6px}
+.evidence-explorer .interpretation{border-left:4px solid var(--ex-teal);background:var(--ex-surface);padding:13px 17px;margin:22px 0}
+.evidence-explorer .interpretation p{margin:0}
+.evidence-explorer .methods{margin-top:25px;border-top:1px solid var(--ex-line);padding-top:16px}
+.evidence-explorer summary{cursor:pointer;min-height:44px;padding:7px 0;font-weight:700}
+.evidence-explorer .method-section{padding:18px 0 22px;scroll-margin-top:20px;border-bottom:1px solid var(--ex-line)}
+.evidence-explorer .method-section dl{margin:14px 0}
+.evidence-explorer dt{font-weight:700;margin:16px 0 4px}
+.evidence-explorer dd{margin:0}
+.evidence-explorer .source-note{font-size:14px;color:var(--ex-muted)}
+.evidence-explorer .static-links{display:flex;gap:10px 20px;flex-wrap:wrap;margin:12px 0 0;padding:0;list-style:none;font-size:14px}
+.evidence-explorer .static-links a{display:inline-block;padding:6px 0}
+.evidence-explorer dialog{color:var(--ex-ink);background:white;border:1px solid var(--ex-line);padding:0;max-width:680px;width:calc(100% - 28px);max-height:calc(100dvh - 28px);font:inherit;overflow:auto;border-radius:5px;box-shadow:0 10px 45px #102c4566;overscroll-behavior:contain}
+.evidence-explorer dialog::backdrop{background:#102c4566}
+.evidence-explorer .dialog-top{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 20px;background:white;border-bottom:1px solid var(--ex-line);z-index:1}
+.evidence-explorer .dialog-top p{font-size:14px;margin:0;color:var(--ex-muted)}
+.evidence-explorer button{color:var(--ex-blue);background:white;border:1px solid #8cabc7;border-radius:3px;padding:8px 12px;min-height:44px;font:inherit;font-weight:700;cursor:pointer}
+.evidence-explorer button:hover{background:#edf4fb}
+.evidence-explorer .dialog-body{padding:22px}
+.evidence-explorer .dialog-body .method-section{border:0;padding:0}
+.evidence-explorer .dialog-body .return-link{display:none}
+@container(max-width:520px){.evidence-explorer h2{font-size:24px}.evidence-explorer .study-grid{grid-template-columns:1fr;gap:20px}.evidence-explorer .relation-wide{display:none}.evidence-explorer .relation-narrow{display:block}.evidence-explorer .study{padding-top:14px}.evidence-explorer .metric{font-size:29px}}
+@media(max-width:560px){.note-shell{padding:20px 12px 45px}.note-shell>header h1{font-size:25px}.evidence-explorer{padding:18px}.evidence-explorer .dialog-top{padding:10px 14px}.evidence-explorer .dialog-body{padding:18px}}
+@media(prefers-reduced-motion:reduce){.evidence-explorer *{scroll-behavior:auto!important}}
+@media print{.demo-page{background:white}.note-shell{padding:0}.evidence-explorer .methods{display:block}.evidence-explorer dialog{display:none}.evidence-explorer details>*,.evidence-explorer .method-section{display:block!important}.evidence-explorer .method-link{border:0;padding:0}.evidence-explorer{break-inside:auto}.evidence-explorer .study{break-inside:avoid}}
